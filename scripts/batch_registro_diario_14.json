@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A82:O86",
+    "data": [
+      [
+        "81",
+        "2026-11-29 19:15:10",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga 3/4 con cola bordada",
+        "1",
+        "https://drive.google.com/file/d/1OOYkFH3jr0ed9JwpXmqoz16PCAldX9Zx/view",
+        "628_Traje_Bordado_Tafeta_M34_Cola_Bordada_PRO_v2.jpg",
+        "1cZfZEsOQ-RvZcWnlSRtIVV4rrKWjnzWM",
+        "https://drive.google.com/file/d/1cZfZEsOQ-RvZcWnlSRtIVV4rrKWjnzWM/view",
+        "output\\Lote_Prueba_Diario\\628_Traje_Bordado_Tafeta_M34_Cola_Bordada_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano y base circular de madera, vestido tafeta fucsia/magenta escote corazón y mangas 3/4 ondeadas con bordados florales rosados/lilas/verdes, pretina bordada, sobrefalda/peplum bordada y plisado inferior rosa pálido con filo fucsia en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1OOYkFH3jr0ed9JwpXmqoz16PCAldX9Zx\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1cZfZEsOQ-RvZcWnlSRtIVV4rrKWjnzWM\")"
+      ],
+      [
+        "82",
+        "2026-11-29 19:15:10",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga 3/4 Flores Celeste",
+        "1",
+        "https://drive.google.com/file/d/1nbe_rW0qcYkA_5QFkyATjhn2sl6Fdaqe/view",
+        "635_Traje_Bordado_Tafeta_M34_Flores_Celeste_PRO_v2.jpg",
+        "1DAWvDroCJNI1MtPXrPGVdR0LZIbTvCHh",
+        "https://drive.google.com/file/d/1DAWvDroCJNI1MtPXrPGVdR0LZIbTvCHh/view",
+        "output\\Lote_Prueba_Diario\\635_Traje_Bordado_Tafeta_M34_Flores_Celeste_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y 3 alfileres dorados, blusa celeste satinada con vivo azul marino y mangas 3/4, bordados florales azul/blanco/dorado, pretina y falda azul petróleo con alforzas, espirales bordados y plisado inferior con filo dorado/beige en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1nbe_rW0qcYkA_5QFkyATjhn2sl6Fdaqe\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1DAWvDroCJNI1MtPXrPGVdR0LZIbTvCHh\")"
+      ],
+      [
+        "83",
+        "2026-11-29 19:15:10",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga 3/4 Flores Rosadas",
+        "1",
+        "https://drive.google.com/file/d/1TnlUwsZfsGT_29BCroBzYsHJcxV7QM85/view",
+        "643_Traje_Bordado_Tafeta_M34_Flores_Rosadas_PRO_v2.jpg",
+        "1rmMI2_zbgItzGihJLa7PuFzCuC5TOpIO",
+        "https://drive.google.com/file/d/1rmMI2_zbgItzGihJLa7PuFzCuC5TOpIO/view",
+        "output\\Lote_Prueba_Diario\\643_Traje_Bordado_Tafeta_M34_Flores_Rosadas_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí negro con base circular de madera limpia (sin bolsa azul ni prendas de fondo), vestido tafeta durazno/rosado pastel mangas 3/4 con bordados florales fucsia/rosado y tallos verdes, alforzas horizontales y plisado durazno con filo magenta en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1TnlUwsZfsGT_29BCroBzYsHJcxV7QM85\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1rmMI2_zbgItzGihJLa7PuFzCuC5TOpIO\")"
+      ],
+      [
+        "84",
+        "2026-11-29 19:15:10",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga Larga Escote Fucsia",
+        "1",
+        "https://drive.google.com/file/d/1VIv4x2jIUI2-Cv4Ay4NLMiHqPiKA_p1O/view",
+        "649_Traje_Bordado_Tafeta_MLarga_Escote_Fucsia_PRO_v2.jpg",
+        "1J05geiAW1tHta6BitUlV1zouV5xpFwbM",
+        "https://drive.google.com/file/d/1J05geiAW1tHta6BitUlV1zouV5xpFwbM/view",
+        "output\\Lote_Prueba_Diario\\649_Traje_Bordado_Tafeta_MLarga_Escote_Fucsia_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate alto torneado de madera, vestido tafeta marfil/perla manga larga ligeramente abullonada con bordados florales fucsia/amarillo/verde en escote, pecho, puños, pretina y falda, alforzas, greca blanca recogida y plisado marfil en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1VIv4x2jIUI2-Cv4Ay4NLMiHqPiKA_p1O\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1J05geiAW1tHta6BitUlV1zouV5xpFwbM\")"
+      ],
+      [
+        "85",
+        "2026-11-29 19:15:10",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga Larga Escote Monocromático",
+        "1",
+        "https://drive.google.com/file/d/1rBz1KxUCt-yFvugOg0zwks-mvFm7vzRC/view",
+        "655_Traje_Bordado_Tafeta_MLarga_Escote_Monocromatico_PRO_v2.jpg",
+        "1sFGbLXXaDG8P4VDuWq0Hx11ybcyrzZX8",
+        "https://drive.google.com/file/d/1sFGbLXXaDG8P4VDuWq0Hx11ybcyrzZX8/view",
+        "output\\Lote_Prueba_Diario\\655_Traje_Bordado_Tafeta_MLarga_Escote_Monocromatico_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí negro con aro y base circular de madera limpia (sin mano/prenda lateral ni objetos de fondo), vestido vino/guinda satinado manga larga escote cuadrado festoneado con bordado floral monocromático crema/blanco, alforzas, bobo blanco y doble plisado vino/blanco en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1rBz1KxUCt-yFvugOg0zwks-mvFm7vzRC\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1sFGbLXXaDG8P4VDuWq0Hx11ybcyrzZX8\")"
+      ]
+    ]
+  }
+]

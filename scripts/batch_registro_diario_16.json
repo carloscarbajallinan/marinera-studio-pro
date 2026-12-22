@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A92:O96",
+    "data": [
+      [
+        "91",
+        "2026-12-01 13:10:04",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga corta falda 2 bobos",
+        "506022568_683584097998439_5290839247550060621_n.jpg",
+        "https://drive.google.com/file/d/1RFjUgs9FqX2OnkXTOU6nxCsipA8Vt_7K/view",
+        "704_Traje_Mochero_MCorta_Falda_2_Bobos_PRO_v2.jpg",
+        "1EkPpIAwthjknt4YpJGNesLefc6HqiUL8",
+        "https://drive.google.com/file/d/1EkPpIAwthjknt4YpJGNesLefc6HqiUL8/view",
+        "output\\Lote_Prueba_Diario\\704_Traje_Mochero_MCorta_Falda_2_Bobos_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto bailarina descalza en giro sosteniendo pañuelo blanco de encaje (sin logos MP/Marinera con Tradición ni fondo exterior), blusa manga corta azul marino con bordado floral cobre/dorado, pretina y falda azul marino amplia con espirales cobre/dorado y 2 bobos plisados en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1RFjUgs9FqX2OnkXTOU6nxCsipA8Vt_7K\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1EkPpIAwthjknt4YpJGNesLefc6HqiUL8\")"
+      ],
+      [
+        "92",
+        "2026-12-01 13:10:04",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga Larga bobo recogido",
+        "1",
+        "https://drive.google.com/file/d/11HcezMCT0CzE3YWNGSbWlRkSp6vSmuZe/view",
+        "721_Traje_Mochero_MLarga_Bobo_Recogido_PRO_v2.jpg",
+        "1LooRYFOgJNxBr73W259BZvIBS1V2w_j6",
+        "https://drive.google.com/file/d/1LooRYFOgJNxBr73W259BZvIBS1V2w_j6/view",
+        "output\\Lote_Prueba_Diario\\721_Traje_Mochero_MLarga_Bobo_Recogido_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y alfiler, blusa blanca manga larga con cuello cuadrado terracota bordado en blanco y encaje plisado blanco, puños bordados, pretina y falda satinada terracota/cobre con alforzas, bordados en espiral blanco, bobo recogido con ribete blanco y enagua crema asomando en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11HcezMCT0CzE3YWNGSbWlRkSp6vSmuZe\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1LooRYFOgJNxBr73W259BZvIBS1V2w_j6\")"
+      ],
+      [
+        "93",
+        "2026-12-01 13:10:04",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga larga con bobos",
+        "1",
+        "https://drive.google.com/file/d/1waO4KguMeexdWlv12zJSL85s6kf5xfnZ/view",
+        "726_Traje_Mochero_MLarga_Con_Bobos_PRO_v2.jpg",
+        "1783hLTxu5w0mCcYRfS2WDtAaYVuGu6ZD",
+        "https://drive.google.com/file/d/1783hLTxu5w0mCcYRfS2WDtAaYVuGu6ZD/view",
+        "output\\Lote_Prueba_Diario\\726_Traje_Mochero_MLarga_Con_Bobos_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí negro con alfiler y base circular de madera limpia (sin entorno de tienda ni bolsa azul), vestido fucsia intenso manga larga con cuello cuadrado de encaje plisado blanco y bordado en espiral blanco, puños bordados, pretina, alforzas, bobo recogido blanco, faldón plisado vertical fucsia y vuelo plisado blanco inferior en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1waO4KguMeexdWlv12zJSL85s6kf5xfnZ\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1783hLTxu5w0mCcYRfS2WDtAaYVuGu6ZD\")"
+      ],
+      [
+        "94",
+        "2026-12-01 13:10:04",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga larga sin bobos",
+        "1",
+        "https://drive.google.com/file/d/11pjFJPFrFCYZvix4x7y4VYnxb00Y0o1e/view",
+        "741_Traje_Mochero_MLarga_Sin_Bobos_PRO_v2.jpg",
+        "1z8UOoRCEmjdcRIhX1tV-ioJ0QwZueKU7",
+        "https://drive.google.com/file/d/1z8UOoRCEmjdcRIhX1tV-ioJ0QwZueKU7/view",
+        "output\\Lote_Prueba_Diario\\741_Traje_Mochero_MLarga_Sin_Bobos_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera, alfiler y base de madera asomando abajo, vestido blanco satinado manga larga con bordados en espiral morado/índigo en cuello cuadrado, pechera, puños, pretina y falda, alforzas horizontales, lazos/rositas de cinta blanca y doble plisado blanco inferior en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11pjFJPFrFCYZvix4x7y4VYnxb00Y0o1e\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1z8UOoRCEmjdcRIhX1tV-ioJ0QwZueKU7\")"
+      ],
+      [
+        "95",
+        "2026-12-01 13:10:04",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje Morrope / Traje Mórrope de Lambayeque Celeste",
+        "1",
+        "https://drive.google.com/file/d/1eFlMz0-XNx8Yv6ibfQ6qZmQcF-dtOlAi/view",
+        "747_Traje_Morrope_Lambayeque_Celeste_PRO_v2.jpg",
+        "1lcFWgPzbaXTM7PQVPAu6YT-JfO_NH_zl",
+        "https://drive.google.com/file/d/1lcFWgPzbaXTM7PQVPAu6YT-JfO_NH_zl/view",
+        "output\\Lote_Prueba_Diario\\747_Traje_Morrope_Lambayeque_Celeste_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate torneado y base circular de madera, vestido tradicional Mórrope celeste manga larga con bordados florales y espirales en negro en cuello, centro del torso, mangas, pretina y falda, y doble vuelo plisado celeste con encaje blanco festoneado en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1eFlMz0-XNx8Yv6ibfQ6qZmQcF-dtOlAi\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1lcFWgPzbaXTM7PQVPAu6YT-JfO_NH_zl\")"
+      ]
+    ]
+  }
+]

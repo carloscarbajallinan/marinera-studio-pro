@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A47:O51",
+    "data": [
+      [
+        "46",
+        "2026-11-18 13:10:52",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Azul Marino con cinta blanca",
+        "1",
+        "https://drive.google.com/file/d/1e2Z6kinley797GCFbaO1x9wpW2-v-aKF/view",
+        "402_Falda_Razo_Azul_Marino_cinta_blanca_PRO_v2.jpg",
+        "1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5",
+        "https://drive.google.com/file/d/1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5/view",
+        "output\\Lote_Prueba_Diario\\402_Falda_Razo_Azul_Marino_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa bordada pavos azules, faja rayada y falda de raso azul marino con cinta blanca y bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1e2Z6kinley797GCFbaO1x9wpW2-v-aKF\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5\")"
+      ],
+      [
+        "47",
+        "2026-11-18 13:10:52",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Azul Marino Entero",
+        "1",
+        "https://drive.google.com/file/d/1hEBQYPHCc0LUebKRq_06148v4Ac0fBYC/view",
+        "408_Falda_Razo_Azul_Marino_Entero_PRO_v2.jpg",
+        "1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP",
+        "https://drive.google.com/file/d/1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP/view",
+        "output\\Lote_Prueba_Diario\\408_Falda_Razo_Azul_Marino_Entero_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada, faja roja y falda de raso azul marino entero con bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1hEBQYPHCc0LUebKRq_06148v4Ac0fBYC\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP\")"
+      ],
+      [
+        "48",
+        "2026-11-18 13:10:52",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Negro con cinta blanca",
+        "1",
+        "https://drive.google.com/file/d/1akVx_Jv256cBOh8-Hmze3sYHKqCyG9dt/view",
+        "427_Falda_Razo_Negro_cinta_blanca_PRO_v2.jpg",
+        "1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx",
+        "https://drive.google.com/file/d/1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx/view",
+        "output\\Lote_Prueba_Diario\\427_Falda_Razo_Negro_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada, faja roja y falda de raso negro con cinta blanca fruncida y bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1akVx_Jv256cBOh8-Hmze3sYHKqCyG9dt\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx\")"
+      ],
+      [
+        "49",
+        "2026-11-18 13:10:52",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Negro entero",
+        "1",
+        "https://drive.google.com/file/d/1QhHspUh_a-mCMRce6UeB8HapgFbhQkmc/view",
+        "432_Falda_Razo_Negro_Entero_PRO_v2.jpg",
+        "1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r",
+        "https://drive.google.com/file/d/1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r/view",
+        "output\\Lote_Prueba_Diario\\432_Falda_Razo_Negro_Entero_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada, faja roja y falda de raso negro entero con bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1QhHspUh_a-mCMRce6UeB8HapgFbhQkmc\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r\")"
+      ],
+      [
+        "50",
+        "2026-11-18 13:10:52",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Verde jade con cinta blanca",
+        "1",
+        "https://drive.google.com/file/d/1T8IuwHJ1cmnCVPcauIegc4AhlygId3wk/view",
+        "440_Falda_Razo_Verde_Jade_cinta_blanca_PRO_v2.jpg",
+        "1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H",
+        "https://drive.google.com/file/d/1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H/view",
+        "output\\Lote_Prueba_Diario\\440_Falda_Razo_Verde_Jade_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa bordada pavos verdes, faja rayada verde jade y falda de raso verde jade con cinta blanca y bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1T8IuwHJ1cmnCVPcauIegc4AhlygId3wk\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H\")"
+      ]
+    ]
+  }
+]

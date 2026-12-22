@@ -1,0 +1,107 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F419:I419",
+    "data": [
+      [
+        "COMPLETADO",
+        "d72049af_Falda_Razo_Coral_cinta_blanca_PRO_v2.jpg",
+        "1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY",
+        "https://drive.google.com/file/d/1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L419",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F422:I422",
+    "data": [
+      [
+        "COMPLETADO",
+        "34a63e97_Falda_Razo_Lila_cinta_morada_PRO_v2.jpg",
+        "1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu",
+        "https://drive.google.com/file/d/1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L422",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F425:I425",
+    "data": [
+      [
+        "COMPLETADO",
+        "1841c6d0_Falda_Razo_Morada_cinta_blanca_PRO_v2.jpg",
+        "1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi",
+        "https://drive.google.com/file/d/1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L425",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F439:I439",
+    "data": [
+      [
+        "COMPLETADO",
+        "781c5a14_Falda_Razo_Rosada_cinta_blanca_PRO_v2.jpg",
+        "1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp",
+        "https://drive.google.com/file/d/1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L439",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F440:I440",
+    "data": [
+      [
+        "COMPLETADO",
+        "59c902a0_Falda_Razo_Turquesa_cinta_blanca_PRO_v2.jpg",
+        "1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8",
+        "https://drive.google.com/file/d/1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L440",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8\")"
+      ]
+    ]
+  }
+]

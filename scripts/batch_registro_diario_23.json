@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A127:O131",
+    "data": [
+      [
+        "126",
+        "2026-12-15 13:59:36",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Azul Eléctrico con cinta blanca / Para sacar el color",
+        "8DA9D8B5-6335-4BDC-9353-B92B73C981AC_1_201_a.jpeg",
+        "https://drive.google.com/file/d/1rnlLkiYDhpM-XzmzjDRSQB7H2jRiG14F/view",
+        "796_Falda_Razo_Azul_Electrico_Cinta_Blanca_PRO_v2.jpg",
+        "12NNrHTzkimaBe4E1dQgTE8QV8jGkiJAf",
+        "https://drive.google.com/file/d/12NNrHTzkimaBe4E1dQgTE8QV8jGkiJAf/view",
+        "output\\Lote_Prueba_Diario\\796_Falda_Razo_Azul_Electrico_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_23_796_20261215 (v1, 100/100): Blusa blanca con bordado de pavos reales azules y falda plisada de razo azul eléctrico con cinta blanca recogida intactas, sin prenda morada lateral, tela celeste, reflejos de plástico ni etiqueta 5 en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1rnlLkiYDhpM-XzmzjDRSQB7H2jRiG14F\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/12NNrHTzkimaBe4E1dQgTE8QV8jGkiJAf\")"
+      ],
+      [
+        "127",
+        "2026-12-15 13:59:36",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Coral con cinta blanca / Para sacar el color",
+        "IMG_0978.jpg",
+        "https://drive.google.com/file/d/1m7g7l1k1GIz_FozlJQWKnhnfgm6MBCnk/view",
+        "798_Falda_Razo_Coral_Cinta_Blanca_PRO_v2.jpg",
+        "1yWwHPVRwtEVG4Yazdev3OXa74TbnAzKX",
+        "https://drive.google.com/file/d/1yWwHPVRwtEVG4Yazdev3OXa74TbnAzKX/view",
+        "output\\Lote_Prueba_Diario\\798_Falda_Razo_Coral_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_23_798_20261215 (v1, 100/100): Blusa blanca bordada con pavos reales coral, falda de razo coral, tocado de orquídeas blancas y aretes de filigrana dorada intactos sin tarjeta negra inferior derecha en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1m7g7l1k1GIz_FozlJQWKnhnfgm6MBCnk\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1yWwHPVRwtEVG4Yazdev3OXa74TbnAzKX\")"
+      ],
+      [
+        "128",
+        "2026-12-15 13:59:36",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rojo con cinta blanca / Para sacar el color",
+        "f0150d9c-02b0-42b6-a0e6-8bfb7a0f3722.JPG",
+        "https://drive.google.com/file/d/1-1QteNIq8BDm7x-At3HMvyq6w6C27wkF/view",
+        "804_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "1t6CmX78VGRpbdn_syKbjmoCymzuODL10",
+        "https://drive.google.com/file/d/1t6CmX78VGRpbdn_syKbjmoCymzuODL10/view",
+        "output\\Lote_Prueba_Diario\\804_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_23_804_20261215 (v1, 100/100): Falda completa de razo rojo vivo con alforzas horizontales, cinta blanca recogida y bobo plisado con ribete blanco aislada limpiamente sin estantes, bolsas ni parante en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1-1QteNIq8BDm7x-At3HMvyq6w6C27wkF\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1t6CmX78VGRpbdn_syKbjmoCymzuODL10\")"
+      ],
+      [
+        "129",
+        "2026-12-15 13:59:36",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rojo con cinta blanca / Para sacar el color",
+        "WhatsApp Image 2026-06-25 at 9.17.18 PM.jpeg",
+        "https://drive.google.com/file/d/1JSaNiHAOSTSMUP07GtHBstLhTZMV8O_7/view",
+        "805_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "1JwMOHJrpzF7RO4m3VV52QDjadgn4rsgp",
+        "https://drive.google.com/file/d/1JwMOHJrpzF7RO4m3VV52QDjadgn4rsgp/view",
+        "output\\Lote_Prueba_Diario\\805_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_23_805_20261215 (v1, 100/100): Conjunto intacto de blusa blanca bordada con pavos reales rojos, faja rayada roja con blanco y falda plisada de razo rojo con cinta blanca sin prendas de tienda en esquina superior derecha en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1JSaNiHAOSTSMUP07GtHBstLhTZMV8O_7\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1JwMOHJrpzF7RO4m3VV52QDjadgn4rsgp\")"
+      ],
+      [
+        "130",
+        "2026-12-15 13:59:36",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rosada con cinta blanca / Para sacar el color",
+        "EA506BDD-C261-4A55-9386-617D862086B8_1_201_a.jpeg",
+        "https://drive.google.com/file/d/1OsWg-qOHDSACzoW77sY7KmN3dqlA1eDf/view",
+        "808_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "13iVL_W8JFOtApbq8mPim3PhKjCF9SB7Z",
+        "https://drive.google.com/file/d/13iVL_W8JFOtApbq8mPim3PhKjCF9SB7Z/view",
+        "output\\Lote_Prueba_Diario\\808_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_23_808_20261215 (v1, 100/100): Blusa blanca con bordado de pavos reales rosados y flores junto con faja rayada fucsia y blanco intactas, sin tarjetas en esquina inferior izquierda ni tela gris oscura en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1OsWg-qOHDSACzoW77sY7KmN3dqlA1eDf\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/13iVL_W8JFOtApbq8mPim3PhKjCF9SB7Z\")"
+      ]
+    ]
+  }
+]

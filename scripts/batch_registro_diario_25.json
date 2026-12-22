@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A137:O141",
+    "data": [
+      [
+        "136",
+        "2026-12-18 13:11:27",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "10",
+        "https://drive.google.com/file/d/1tN0MQBx1iDM-QX1sZ28GEZEamFLC6Oy4/view",
+        "819_Falda_Shantung_Dos_Colores_10_PRO_v2.jpg",
+        "1ggvrEWrVBfc0Cl3C0FlZ_fDN39ru3cPG",
+        "https://drive.google.com/file/d/1ggvrEWrVBfc0Cl3C0FlZ_fDN39ru3cPG/view",
+        "output\\Lote_Prueba_Diario\\819_Falda_Shantung_Dos_Colores_10_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_25_819_20261218 (v1, 100/100): Maniquí clásico con blusa blanca bordada morado/rosado, faja rayada y falda de shantung morado con doble bobo morado/rosado claro intactos en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1tN0MQBx1iDM-QX1sZ28GEZEamFLC6Oy4\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ggvrEWrVBfc0Cl3C0FlZ_fDN39ru3cPG\")"
+      ],
+      [
+        "137",
+        "2026-12-18 13:11:27",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "11",
+        "https://drive.google.com/file/d/13y5U3PWUUlV-qitPtZn0Ij4WJaJJIZ-0/view",
+        "820_Falda_Shantung_Dos_Colores_11_PRO_v2.jpg",
+        "1FwRQbcLf0dKxDMnyb-ugErQEtrW9EeSe",
+        "https://drive.google.com/file/d/1FwRQbcLf0dKxDMnyb-ugErQEtrW9EeSe/view",
+        "output\\Lote_Prueba_Diario\\820_Falda_Shantung_Dos_Colores_11_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_25_820_20261218 (v1, 100/100): Maniquí clásico con blusa blanca de encaje floral y falda de shantung fucsia con escarola lila y doble bobo fucsia/lila intactos en corte exacto sobre fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/13y5U3PWUUlV-qitPtZn0Ij4WJaJJIZ-0\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1FwRQbcLf0dKxDMnyb-ugErQEtrW9EeSe\")"
+      ],
+      [
+        "138",
+        "2026-12-18 13:11:27",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "12",
+        "https://drive.google.com/file/d/12UhecpYb3QN0Lf5o02k8ea_oLm3y7SX-/view",
+        "821_Falda_Shantung_Dos_Colores_12_PRO_v2.jpg",
+        "1m0S6tTAA3WOWwVW_IpQComie_VfZLg9j",
+        "https://drive.google.com/file/d/1m0S6tTAA3WOWwVW_IpQComie_VfZLg9j/view",
+        "output\\Lote_Prueba_Diario\\821_Falda_Shantung_Dos_Colores_12_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_25_821_20261218 (v1, 100/100): Ambos maniquíes y conjuntos completos (guinda con dorado oliva y amarillo oro con blanco) intactos sin paredes, zócalo ni alfombra peluda sobre fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/12UhecpYb3QN0Lf5o02k8ea_oLm3y7SX-\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1m0S6tTAA3WOWwVW_IpQComie_VfZLg9j\")"
+      ],
+      [
+        "139",
+        "2026-12-18 13:11:27",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "4",
+        "https://drive.google.com/file/d/1F9HcUFbcQ3tLPyXpCsC0mlw1rC1MR1AB/view",
+        "824_Falda_Shantung_Dos_Colores_4_PRO_v2.jpg",
+        "1SFh8Wy2zbajKTM2ogDaiW9DejD6B6KRi",
+        "https://drive.google.com/file/d/1SFh8Wy2zbajKTM2ogDaiW9DejD6B6KRi/view",
+        "output\\Lote_Prueba_Diario\\824_Falda_Shantung_Dos_Colores_4_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_25_824_20261218 (v1, 100/100): Maniquí con blusa blanca calada y falda de shantung guinda extendida con dorado oliva intactos sin alfombra, zócalo ni tela amarilla residual sobre fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1F9HcUFbcQ3tLPyXpCsC0mlw1rC1MR1AB\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1SFh8Wy2zbajKTM2ogDaiW9DejD6B6KRi\")"
+      ],
+      [
+        "140",
+        "2026-12-18 13:11:27",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "5",
+        "https://drive.google.com/file/d/13EPzO3gyQTcW7t9pbRR1QfMtG2vEqpS5/view",
+        "825_Falda_Shantung_Dos_Colores_5_PRO_v2.jpg",
+        "186AtXW-sqcFgcENQy5toOSzyO7O8m5F7",
+        "https://drive.google.com/file/d/186AtXW-sqcFgcENQy5toOSzyO7O8m5F7/view",
+        "output\\Lote_Prueba_Diario\\825_Falda_Shantung_Dos_Colores_5_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_25_825_20261218 (v1, 100/100): Toma cintura abajo de falda shantung guinda con dorado oliva y mangas de encaje intactas sin pared, alfombra ni falda amarilla vecina sobre fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/13EPzO3gyQTcW7t9pbRR1QfMtG2vEqpS5\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/186AtXW-sqcFgcENQy5toOSzyO7O8m5F7\")"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "ruleset_id": "marinera_power_v6_3",
+  "version": "2.0.0",
+  "description": "Reglas de negocio, candados anti-alucinación y controles del Colab V6.3 + skill marinera-power-orchestrator.",
+  "api_config": {
+    "model": "gemini-2.5-flash-image",
+    "temperature": 0.15,
+    "aspect_ratio": "2:3",
+    "reference_plate": "0_REFERENCIA_ESTUDIO_E5E1DE_V2.jpg",
+    "multimodal_order": ["Imagen 1 (Original normalizada JPEG RGB)", "Imagen 2 (Placa Oficial V2 #E5E1DE)"],
+    "canary_required": true,
+    "canary_sample_size": 5
+  },
+  "thresholds": {
+    "min_approval_score": 90,
+    "min_confidence": 0.80,
+    "uncertainty_floor": 0.60,
+    "max_iterations": 4
+  },
+  "scoring_weights": {
+    "business_rules_compliance": 40,
+    "physical_clarity": 25,
+    "identity_preservation": 20,
+    "executability": 15
+  },
+  "hard_rules": [
+    {
+      "id": "HR-01",
+      "name": "Fondo exacto #E5E1DE sin adjetivos subjetivos",
+      "description": "Debe especificar el código HEX #E5E1DE y evitar adjetivos subjetivos que desvían el tono hacia beige (arena, arena suave, arena cálido, cálido, beige, crema, hueso, marfil).",
+      "required_any_regex": ["#E5E1DE"],
+      "forbidden_terms": [
+        "gris neutro cálido arena suave",
+        "arena cálido",
+        "arena suave",
+        "arena",
+        "beige",
+        "crema",
+        "cálido",
+        "calido",
+        "hueso",
+        "marfil"
+      ],
+      "remediation": "Reemplaza cualquier adjetivo subjetivo de color por '#E5E1DE' (fondo gris claro liso #E5E1DE sin degradados ni viñetas)."
+    },
+    {
+      "id": "HR-02",
+      "name": "Prohibición de porcentajes rígidos y zoom-out",
+      "description": "No usar porcentajes de escala (ej. 85%, 90%) ni instrucciones que alejen la cámara o reduzcan al sujeto.",
+      "forbidden_regex": ["\\b\\d{1,3}%", "zoom[-\\s]?out", "alejar la c[aá]mara", "alejar la toma", "achicar"],
+      "remediation": "Elimina porcentajes rígidos (85%/90%) o instrucciones de zoom-out; indica mantener exactamente la proporción y encuadre de la Imagen 1."
+    },
+    {
+      "id": "HR-03",
+      "name": "Preservación estricta de pose, tamaño y encuadre (Cero Outpainting)",
+      "description": "El prompt debe instruir explícitamente que el sujeto/producto conserve exactamente su pose, posición, tamaño y encuadre original sin inventar partes no visibles.",
+      "required_any_regex": [
+        "(misma pose|pose original|misma postura|intact[oa]|sin alterar|exactamente igual)",
+        "(mismo encuadre|misma proporci[oó]n|sin inventar|no inventar|mismo corte)"
+      ],
+      "remediation": "Agrega una instrucción explícita: 'Mantén exactamente la misma proporción, tamaño, postura y encuadre de la Imagen 1, sin inventar partes no visibles'."
+    },
+    {
+      "id": "HR-04",
+      "name": "Lenguaje directo libre de tecnicismos confusos",
+      "description": "Evitar jerga técnica abstracta que confunde al modelo de imagen (Scale Lock, Bounding Box, Outpainting).",
+      "forbidden_terms": ["scale lock", "bounding box", "subject bounding box", "outpainting"],
+      "remediation": "Sustituye los tecnicismos por descripciones físicas directas del resultado esperado."
+    },
+    {
+      "id": "HR-05",
+      "name": "Control de exceso de negaciones (EXCESO_PROHIBIDO)",
+      "description": "El exceso de la palabra 'PROHIBIDO' (>= 2 veces) genera rigidez y artefactos en Gemini Image; usar instrucciones positivas.",
+      "max_occurrences": {
+        "term": "PROHIBIDO",
+        "max_count": 1
+      },
+      "remediation": "Reduce el uso de 'PROHIBIDO' a máximo 1 vez y reescribe las restricciones en lenguaje positivo y directo."
+    },
+    {
+      "id": "HR-06",
+      "name": "Contrato multimodal explícito para 1-Desde Cero (Imagen 1 e Imagen 2)",
+      "description": "En 1-Desde Cero con Placa Oficial V2, el prompt debe referenciar explícitamente a 'Imagen 1' (sujeto original) e 'Imagen 2' (estudio #E5E1DE).",
+      "requires_context_flag": "usar_referencia",
+      "default_when_missing": true,
+      "exclude_when_process_matches": ["2-Retoque IA"],
+      "required_any_regex": ["Imagen 1", "Imagen 2"],
+      "remediation": "Incluye referencias explícitas a 'Imagen 1' (sujeto original) e 'Imagen 2' (estudio oficial #E5E1DE)."
+    },
+    {
+      "id": "HR-07",
+      "name": "Prohibición de texto ambiguo '1:1' o 'REFERENCIA (1:1)'",
+      "description": "El término '1:1' confunde al modelo con proporción cuadrada 1:1 cuando el catálogo final es 2:3 en Python.",
+      "forbidden_regex": ["\\b1:1\\b", "REFERENCIA\\s*\\(1:1\\)"],
+      "remediation": "Elimina '1:1' y 'REFERENCIA (1:1)'; usa lenguaje físico directo como 'misma escala, tamaño y encuadre de la foto original'."
+    },
+    {
+      "id": "HR-08",
+      "name": "2-Retoque IA sin placa vacía Imagen 2",
+      "description": "En retoque puntual sobre imagen ya aislada (#E5E1DE), no enviar ni referenciar la placa vacía Imagen 2 salvo reemplazo total de fondo.",
+      "when_process_matches": ["2-Retoque IA"],
+      "forbidden_terms": ["Imagen 2"],
+      "remediation": "Retira toda referencia a 'Imagen 2' en 2-Retoque IA y trabaja únicamente sobre la imagen a retocar."
+    }
+  ],
+  "conditional_rules": [
+    {
+      "id": "CR-01",
+      "name": "Maniquíes y accesorios: prohibido 'rostro' o 'de pie'",
+      "description": "En categoría maniquí o accesorio, no mencionar 'rostro' ni 'de pie'; usar descripciones positivas.",
+      "when_category_matches": ["maniqui", "maniquí", "accesorio", "interiores"],
+      "forbidden_terms": ["rostro", "de pie"],
+      "severity": "HARD",
+      "remediation": "Elimina 'rostro' y 'de pie'; describe positivamente el soporte (ej. 'maniquí clásico de tela con remate de madera en el cuello')."
+    },
+    {
+      "id": "CR-02",
+      "name": "Geometría de joyería y filigrana",
+      "description": "En joyería/aretes, exigir que cuelguen rectos, verticales y simétricos sin torcer ganchos.",
+      "when_category_matches": ["joyeria", "joyería", "aretes", "filigrana"],
+      "required_any_regex": ["(recto|vertical|sim[eé]tric)"],
+      "severity": "SOFT",
+      "remediation": "Agrega: 'Los aretes de filigrana deben colgar rectos, verticales y simétricos sin torcer los ganchos'."
+    },
+    {
+      "id": "CR-03",
+      "name": "Fidelidad textil, bordados y pañuelo",
+      "description": "En vestidos, mantos o pañuelos, preservar la trama del bordado en relieve y encaje completo sin puntas amputadas.",
+      "when_category_matches": ["vestido", "manto", "pañuelo", "falda", "indumentaria"],
+      "required_any_regex": ["(bordado|encaje|textura|trama)"],
+      "severity": "SOFT",
+      "remediation": "Especifica preservar la trama del bordado en relieve y el encaje completo sin puntas amputadas."
+    }
+  ],
+  "soft_rules": [
+    {
+      "id": "SR-01",
+      "name": "Piso limpio y sombra de contacto suave",
+      "description": "Especificar sombra suave y natural en la base sin manchas oscuras ni textura de parquet.",
+      "recommended_regex": ["sombra"],
+      "weight": 10,
+      "remediation": "Especifica 'sombra de contacto suave y transparente en la base, piso impecable sin manchas oscuras'."
+    },
+    {
+      "id": "SR-02",
+      "name": "Nitidez y fidelidad cromática",
+      "description": "Instruir preservación de nitidez, textura y fidelidad cromática.",
+      "recommended_regex": ["(nitidez|fidelidad|textura|luminosidad|calidad)"],
+      "weight": 15,
+      "remediation": "Incluye instrucciones para preservar la nitidez, textura y fidelidad cromática original."
+    }
+  ],
+  "uncertainty_triggers": [
+    {
+      "id": "UT-01",
+      "name": "Conflicto de encuadre o sujeto",
+      "description": "Si el prompt menciona cuerpo completo y busto/cintura simultáneamente, o rostro en un maniquí, existe ambigüedad de negocio.",
+      "conflict_pairs": [
+        ["cuerpo completo", "busto"],
+        ["cuerpo completo", "cintura"],
+        ["maniqu", "rostro"]
+      ],
+      "reason": "Contradicción potencial entre tipo de sujeto/encuadre y reglas de preservación."
+    },
+    {
+      "id": "UT-02",
+      "name": "Instrucción ambigua o subjetiva sin criterio medible",
+      "description": "Términos vagos como 'hazlo bonito', 'mejora todo', 'estilo libre', 'como creas mejor' impiden garantizar cumplimiento de reglas de negocio.",
+      "ambiguous_terms": ["hazlo bonito", "mejora todo", "estilo libre", "como creas mejor", "creatividad libre", "sorpréndeme"],
+      "reason": "El prompt delega decisiones de negocio al modelo generativo sin criterios verificables."
+    }
+  ]
+}

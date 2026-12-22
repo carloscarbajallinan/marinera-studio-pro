@@ -1798,7 +1798,11 @@
           isHighlighted: st.includes('REVISION'),
           motivoRechazo: item.Motivo_Rechazo || (dec && dec.reason) || '',
           v2Name: item.ID_Archivo_V2_Corregida || '',
-          v2Url: item.Link_Drive_V2_Corregida || (item.ID_Archivo_V2_Corregida ? 'v2_corregidas/' + item.ID_Archivo_V2_Corregida : ''),
+          v2Url: (() => {
+            const v2DriveId = extractDriveId(item.ID_Archivo_V2_Corregida) || extractDriveId(item.Link_Drive_V2_Corregida);
+            if (v2DriveId) return `https://lh3.googleusercontent.com/d/${v2DriveId}=s800`;
+            return item.Link_Drive_V2_Corregida || (item.ID_Archivo_V2_Corregida ? 'v2_corregidas/' + item.ID_Archivo_V2_Corregida : '');
+          })(),
           analysis
         });
       }).join('');

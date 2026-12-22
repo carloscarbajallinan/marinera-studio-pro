@@ -1,0 +1,82 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F494:M494",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional con Detalles_Pro / Falda Profesional con Detalle en bobo de blonda_Pro",
+        "493_Falda_Prof_Bobo_Blonda_PRO_v2.jpg",
+        "1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR",
+        "https://drive.google.com/file/d/1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR/view",
+        "Sujeto intacto maniquí con vestido negro satinado, aplicaciones florales marfil, alforzas, bobo recogido y blonda negra sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1GwLqs929_bzsRO8vjUpJwdbFKeU5cFQ8\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F496:M496",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional con Detalles_Pro / Falda Profesional con Detalle en bobo de transparencia en 3D_Pro",
+        "495_Falda_Prof_Bobo_Transparencia_3D_PRO_v2.jpg",
+        "1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s",
+        "https://drive.google.com/file/d/1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s/view",
+        "Sujeto y encuadre detalle intactos de falda marfil con flores 3D, encaje floral translúcido y vuelos plisados con base de madera sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/182f7dLi45eF9zLXBVVMj4t1mJq84ph2R\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F499:M499",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional con Detalles_Pro / Falda Profesional con Detalle en bobo recogido_Pro",
+        "498_Falda_Prof_Bobo_Recogido_PRO_v2.jpg",
+        "1bNZMip9bD5G3vtNhhS47c04twf7oEqVs",
+        "https://drive.google.com/file/d/1bNZMip9bD5G3vtNhhS47c04twf7oEqVs/view",
+        "Sujeto intacto maniquí con blusa blanca de broderie y falda turquesa satinada con alforzas y bobo recogido sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1v91Epe23Wu34jJSFKwzPTrAM5uFpXloF\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bNZMip9bD5G3vtNhhS47c04twf7oEqVs\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F505:M505",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional con Detalles_Pro / Falda Profesional con Detalle Superior Trenzado_Pro",
+        "504_Falda_Prof_Superior_Trenzado_PRO_v2.jpg",
+        "1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs",
+        "https://drive.google.com/file/d/1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs/view",
+        "Sujeto y encuadre detalle intactos de falda púrpura satinada plisada con detalle superior trenzado fucsia sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/180gX04PtvX3IHurv2YuO6G0PYYpX564N\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F514:M514",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Tableada_Pro / Falda Profesional Tableada Piel de angel_Pro",
+        "513_Falda_Prof_Tableada_Piel_Angel_PRO_v2.jpg",
+        "1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T",
+        "https://drive.google.com/file/d/1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T/view",
+        "Sujeto intacto maniquí con blusa blanca bordada corazón verde/celeste, faja rayada y falda tableada Piel de Ángel marfil sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1hZnQ2JwRzLXMHQfsy_XpewoPayXNJ_mW\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T\")"
+      ]
+    ]
+  }
+]

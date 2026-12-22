@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A32:O36",
+    "data": [
+      [
+        "31",
+        "2026-11-10 13:12:40",
+        "Fotos catalogo / Para ella / Accesorios / Mantos / Manto de Leche",
+        "3.2 Manto de leche.jpg",
+        "https://drive.google.com/file/d/11_UnlhJ5SwleiCmxKO_tmaL6oEWxzLfi/view",
+        "3_2_Manto_de_leche_PRO_v2.jpg",
+        "1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V",
+        "https://drive.google.com/file/d/1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V/view",
+        "output\\Lote_Prueba_Diario\\3_2_Manto_de_leche_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto bordados y caida en lino perla preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11_UnlhJ5SwleiCmxKO_tmaL6oEWxzLfi\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V\")"
+      ],
+      [
+        "32",
+        "2026-11-10 13:12:40",
+        "Fotos catalogo / Para ella / Accesorios / Tocados / Tocado Látex con Pedrería para Marinera",
+        "4.1 Tocado Látex con Pedrería.jpg",
+        "https://drive.google.com/file/d/1_uViW0yQIXn08xsi0vJZqw7HhSGIcLw0/view",
+        "4_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir",
+        "https://drive.google.com/file/d/1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir/view",
+        "output\\Lote_Prueba_Diario\\4_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto pedreria y latex en relieve preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_uViW0yQIXn08xsi0vJZqw7HhSGIcLw0\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir\")"
+      ],
+      [
+        "33",
+        "2026-11-10 13:12:40",
+        "Fotos catalogo / Para ella / Accesorios / Juego de Collar y Aretes para Marinera",
+        "4.2 collar.jpg",
+        "https://drive.google.com/file/d/1dyS3bZryS7DqUFScdEqnTr9DavijVGo9/view",
+        "4_2_collar_filigrana_PRO_v2.jpg",
+        "1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB",
+        "https://drive.google.com/file/d/1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB/view",
+        "output\\Lote_Prueba_Diario\\4_2_collar_filigrana_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto filigrana en oro fino y engastes preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1dyS3bZryS7DqUFScdEqnTr9DavijVGo9\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB\")"
+      ],
+      [
+        "34",
+        "2026-11-10 13:12:40",
+        "Fotos catalogo / Para ella / Accesorios / Mantos / Manto de Leche",
+        "5.1 MANTO DE LECHE.jpg",
+        "https://drive.google.com/file/d/11UNALjaIQy47NL4FurR3YyX6KHvkvUXN/view",
+        "5_1_MANTO_DE_LECHE_PRO_v2.jpg",
+        "1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG",
+        "https://drive.google.com/file/d/1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG/view",
+        "output\\Lote_Prueba_Diario\\5_1_MANTO_DE_LECHE_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto encajes calados y textura de lino preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11UNALjaIQy47NL4FurR3YyX6KHvkvUXN\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG\")"
+      ],
+      [
+        "35",
+        "2026-11-10 13:12:40",
+        "Fotos catalogo / Para ella / Accesorios / Tocados / Tocado Látex con Pedrería para Marinera",
+        "5.1 Tocado latex con pedreria.jpg",
+        "https://drive.google.com/file/d/1I_1ANCrx4zYn0R-0ssN1sXJxobTUdyuC/view",
+        "5_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo",
+        "https://drive.google.com/file/d/1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo/view",
+        "output\\Lote_Prueba_Diario\\5_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto diseño artesanal trujillano preservado fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1I_1ANCrx4zYn0R-0ssN1sXJxobTUdyuC\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo\")"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F815:M815",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Recogida_Pro / Falda shantung_Pro / Falda Shantung de Color Entero_Pro",
+        "814_Falda_Shantung_Color_Entero_3_PRO_v2.jpg",
+        "1RxSGyMuaU71c40M-IksPnr8EB7z6ia2r",
+        "https://drive.google.com/file/d/1RxSGyMuaU71c40M-IksPnr8EB7z6ia2r/view",
+        "Prompt Auditado LOTE_20_814_20261210 (v2, 100/100): Sujeto intacto maniquí clásico blanco con remate torneado de madera, blusa blanca de encaje floral manga al codo, pretina verde limón con bordado floral fucsia y falda shantung verde limón satinado con alforzas, bobo recogido y vuelo plisado sin jarrón ni alfombra en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/18Y1w6ZoUkMIUdxPHh682-n1cpwYMCRhq\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1RxSGyMuaU71c40M-IksPnr8EB7z6ia2r\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F824:M824",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Recogida_Pro / Falda shantung_Pro / Falda Shantung de Dos Colores_Pro",
+        "823_Falda_Shantung_Dos_Colores_3_PRO_v2.jpg",
+        "1ls7aVn8enSHVYsBrPYiBtHMVIyoqJibf",
+        "https://drive.google.com/file/d/1ls7aVn8enSHVYsBrPYiBtHMVIyoqJibf/view",
+        "Prompt Auditado LOTE_20_823_20261210 (v2, 100/100): Sujeto intacto maniquí clásico blanco con remate plano de madera, conjunto shantung azul petróleo con encaje en escote y mangas largas de tul bordado, bobo con ribete dorado y doble vuelo plisado con bajo dorado sobre base circular de madera sin mural ni losetas en fondo uniforme #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1985antxlMUTj6Fh0LbTiH_gR8CD8_ZUI\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ls7aVn8enSHVYsBrPYiBtHMVIyoqJibf\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F865:M865",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Accesorios_Pro / Accesorios ella pro / Tocados / Kit de marinera / Kit de hilo_Pro",
+        "864_Kit_Marinera_Hilo_1_kit_adulta_PRO_v2.jpg",
+        "1qFAU7PAj8IZAUJC8a76cqIqfffjJflcn",
+        "https://drive.google.com/file/d/1qFAU7PAj8IZAUJC8a76cqIqfffjJflcn/view",
+        "Prompt Auditado LOTE_20_864_20261210 (v1, 100/100): Toma cenital intacta del kit de marinera de hilo para adulta con madeja trenzada marrón oscuro, tocado floral rojo/blanco sobre tul y aretes dorados escalonados rectos, verticales y simétricos en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1qKmaCv7OsSJANaMumN_AFm_ejA-PqktC\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1qFAU7PAj8IZAUJC8a76cqIqfffjJflcn\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F866:M866",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Accesorios_Pro / Accesorios ella pro / Accesorios / Tocados / Kit de marinera / Kit de lana_Pro",
+        "865_Kit_Marinera_Lana_2_kit_nina_PRO_v2.jpg",
+        "1oTD8C3FGCxMd3_ACGZMMZhpS-zwQTx9V",
+        "https://drive.google.com/file/d/1oTD8C3FGCxMd3_ACGZMMZhpS-zwQTx9V/view",
+        "Prompt Auditado LOTE_20_865_20261210 (v1, 100/100): Toma cenital intacta del kit de marinera de lana para niña con madeja trenzada canela/caramelo, tocado floral rojo/blanco y aretes dorados pequeños de tres niveles rectos, verticales y simétricos en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1OIM-aYy22HgXJT51lbLtUcd4aXWhI47j\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1oTD8C3FGCxMd3_ACGZMMZhpS-zwQTx9V\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F867:M867",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Accesorios_Pro / Accesorios ella pro / Accesorios / Tocados / Kit de marinera / Kit de lana_Pro",
+        "866_Kit_Marinera_Lana_1_kit_adulta_PRO_v2.jpg",
+        "1TsSXXVU0RqJ2kFsz9uidwRk_7dfx_q35",
+        "https://drive.google.com/file/d/1TsSXXVU0RqJ2kFsz9uidwRk_7dfx_q35/view",
+        "Prompt Auditado LOTE_20_866_20261210 (v1, 100/100): Toma cenital intacta del kit de marinera de lana para adulta con madeja trenzada marrón chocolate oscuro, tocado floral rojo/blanco y aretes dorados grandes de tres niveles rectos, verticales y simétricos en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1UhwZCjkDCKBXtuBAvUz08tqkDQ2zSr7g\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1TsSXXVU0RqJ2kFsz9uidwRk_7dfx_q35\")"
+      ]
+    ]
+  }
+]

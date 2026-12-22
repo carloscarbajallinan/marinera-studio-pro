@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A117:O121",
+    "data": [
+      [
+        "116",
+        "2026-12-11 13:09:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Lila con cinta morada / Para sacar el color",
+        "IMG_2062.jpeg",
+        "https://drive.google.com/file/d/1TY6M2MQz7Hxt20oclPtwRJM3fs21rekG/view",
+        "800_Falda_Razo_Lila_Cinta_Morada_PRO_v2.jpg",
+        "1t6sdR269ShcTiLxY-zTJs0pS6Hiaq2Gu",
+        "https://drive.google.com/file/d/1t6sdR269ShcTiLxY-zTJs0pS6Hiaq2Gu/view",
+        "output\\Lote_Prueba_Diario\\800_Falda_Razo_Lila_Cinta_Morada_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_21_800_20261211 (v2, 100/100): Sujeto intacto conjunto falda de razo lila plisada con cinta morada, blusa bordada de pavos reales morados, tocado de orquídeas, aretes dorados simétricos y faja morada con etiquetas sin pared ni esquina oscura en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1TY6M2MQz7Hxt20oclPtwRJM3fs21rekG\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1t6sdR269ShcTiLxY-zTJs0pS6Hiaq2Gu\")"
+      ],
+      [
+        "117",
+        "2026-12-11 13:09:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Morada con cinta blanca / Para sacar el color",
+        "7a6a5b16-527d-46b7-b456-e3bbb23f154e.JPG",
+        "https://drive.google.com/file/d/1AdcOpHGrWoK8IHKEMv9wY8_RNlXWVLOP/view",
+        "801_Falda_Razo_Morada_Cinta_Blanca_PRO_v2.jpg",
+        "1Jr4PUTlHgAJNBR8ZXixF1TgCrSqimz6C",
+        "https://drive.google.com/file/d/1Jr4PUTlHgAJNBR8ZXixF1TgCrSqimz6C/view",
+        "output\\Lote_Prueba_Diario\\801_Falda_Razo_Morada_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_21_801_20261211 (v2, 100/100): Encuadre cerrado intacto de falda de razo morado intenso con alforzas, cinta blanca recogida y plisado con ribete blanco eliminando telas inferiores en fondo uniforme #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1AdcOpHGrWoK8IHKEMv9wY8_RNlXWVLOP\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Jr4PUTlHgAJNBR8ZXixF1TgCrSqimz6C\")"
+      ],
+      [
+        "118",
+        "2026-12-11 13:09:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rojo con cinta blanca / Para sacar el color",
+        "9e0ebb61-122c-455e-ac7f-6d748ed9e52c.jpg",
+        "https://drive.google.com/file/d/1pZRCYDUp5KnnuvwpPV6SFqfP2JjsQUCn/view",
+        "802_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "1DTSPqf8r3ywvwdV6eSLm6yRDxqFsaKaW",
+        "https://drive.google.com/file/d/1DTSPqf8r3ywvwdV6eSLm6yRDxqFsaKaW/view",
+        "output\\Lote_Prueba_Diario\\802_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_21_802_20261211 (v1, 100/100): Falda principal de razo rojo con alforzas, cinta blanca recogida y plisado con ribete blanco aislada limpiamente sin falda azul, colgador ni techo en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1pZRCYDUp5KnnuvwpPV6SFqfP2JjsQUCn\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1DTSPqf8r3ywvwdV6eSLm6yRDxqFsaKaW\")"
+      ],
+      [
+        "119",
+        "2026-12-11 13:09:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rosada con cinta blanca / Para sacar el color",
+        "96A4FECF-1659-4761-8269-83127F836B05_1_201_a.jpeg",
+        "https://drive.google.com/file/d/1rOxm_w92gwOEVQQ8h3gRlgBW6fJ6UNMz/view",
+        "806_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "1YAfUC3Wpgzn5oW5XsR5iDUfHj3sqC_as",
+        "https://drive.google.com/file/d/1YAfUC3Wpgzn5oW5XsR5iDUfHj3sqC_as/view",
+        "output\\Lote_Prueba_Diario\\806_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_21_806_20261211 (v1, 100/100): Encuadre intacto de blusa blanca bordada con pavos reales rosados, faja rayada rosada con blanco y tela verde esmeralda con cinta fucsia recogida bajo luz difusa uniforme #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1rOxm_w92gwOEVQQ8h3gRlgBW6fJ6UNMz\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1YAfUC3Wpgzn5oW5XsR5iDUfHj3sqC_as\")"
+      ],
+      [
+        "120",
+        "2026-12-11 13:09:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Turquesa con cinta blanca / Para sacar el color",
+        "WhatsApp Image 2026-06-25 at 8.16.37 PM.jpeg",
+        "https://drive.google.com/file/d/1CbtmNxQcyorxv_Uzq03sPsF8lOcMfLbV/view",
+        "811_Falda_Razo_Turquesa_Cinta_Blanca_PRO_v2.jpg",
+        "1b4WCtfRrnQGaWdaIfrMOaOKkFNJjkwrp",
+        "https://drive.google.com/file/d/1b4WCtfRrnQGaWdaIfrMOaOKkFNJjkwrp/view",
+        "output\\Lote_Prueba_Diario\\811_Falda_Razo_Turquesa_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_21_811_20261211 (v2, 100/100): Conjunto intacto falda de razo turquesa con cinta blanca recogida, blusa y pañuelo bordado con pavo real y encaje festoneado completo, faja azul marino/blanco y tocado de orquídeas en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1CbtmNxQcyorxv_Uzq03sPsF8lOcMfLbV\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1b4WCtfRrnQGaWdaIfrMOaOKkFNJjkwrp\")"
+      ]
+    ]
+  }
+]

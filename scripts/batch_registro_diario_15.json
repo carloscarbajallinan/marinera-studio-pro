@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A87:O91",
+    "data": [
+      [
+        "86",
+        "2026-11-30 13:09:49",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga Larga Escote Rosado",
+        "1",
+        "https://drive.google.com/file/d/10UUcKAaLBY2w__om_PPQtU2_CajQyfMa/view",
+        "670_Traje_Bordado_Tafeta_MLarga_Escote_Rosado_PRO_v2.jpg",
+        "1zfwKxfWTl0ZbI2MDOk1hGBkTC49MFOHS",
+        "https://drive.google.com/file/d/1zfwKxfWTl0ZbI2MDOk1hGBkTC49MFOHS/view",
+        "output\\Lote_Prueba_Diario\\670_Traje_Bordado_Tafeta_MLarga_Escote_Rosado_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y alfiler dorado, vestido tafeta rojo/fucsia intenso manga larga con bordados florales rosados/crema/dorados en escote, puños, pretina y faldón, alforzas horizontales y doble plisado rojo con filo crema/beige en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/10UUcKAaLBY2w__om_PPQtU2_CajQyfMa\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1zfwKxfWTl0ZbI2MDOk1hGBkTC49MFOHS\")"
+      ],
+      [
+        "87",
+        "2026-11-30 13:09:49",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga Larga Flores Laterales",
+        "1",
+        "https://drive.google.com/file/d/1coPxw0Qsnqobq9kC548refwcZ4_ND2Km/view",
+        "674_Traje_Bordado_Tafeta_MLarga_Flores_Laterales_PRO_v2.jpg",
+        "10LsrAvZLzDaq7by7M071zQmER5xXmA9G",
+        "https://drive.google.com/file/d/10LsrAvZLzDaq7by7M071zQmER5xXmA9G/view",
+        "output\\Lote_Prueba_Diario\\674_Traje_Bordado_Tafeta_MLarga_Flores_Laterales_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y alfiler dorado, vestido tafeta rojo teja/terracota satinado manga larga con bordados florales laterales crema/dorado en torso, pretina, puños y falda, alforzas horizontales y doble plisado rojo con filo marfil en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1coPxw0Qsnqobq9kC548refwcZ4_ND2Km\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/10LsrAvZLzDaq7by7M071zQmER5xXmA9G\")"
+      ],
+      [
+        "88",
+        "2026-11-30 13:09:49",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Trajes Elegante con Bordados / Traje Bordado Tafeta Manga Larga Morado Fucsia",
+        "1",
+        "https://drive.google.com/file/d/1fX9NT7hLDqB21laKhnuwbInbV6yCgumw/view",
+        "684_Traje_Bordado_Tafeta_MLarga_Morado_Fucsia_PRO_v2.jpg",
+        "1wetxjTYaz154LpYhRm7LPz0CCK78V_0E",
+        "https://drive.google.com/file/d/1wetxjTYaz154LpYhRm7LPz0CCK78V_0E/view",
+        "output\\Lote_Prueba_Diario\\684_Traje_Bordado_Tafeta_MLarga_Morado_Fucsia_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y base circular, vestido tafeta morado intenso manga larga con bordados florales fucsia/rosado y hojas turquesa en torso, pretina, puños y faldón, y doble plisado inferior morado con filo fucsia vibrante en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1fX9NT7hLDqB21laKhnuwbInbV6yCgumw\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1wetxjTYaz154LpYhRm7LPz0CCK78V_0E\")"
+      ],
+      [
+        "89",
+        "2026-11-30 13:09:49",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga 3/4 sin bobos",
+        "02190BA3-8247-4C3E-A84B-C5E6FD082D5A_1_102_o.jpeg",
+        "https://drive.google.com/file/d/1X8hw5xn9fa-9C7zvAujPOSM_XUhjXtUs/view",
+        "688_Traje_Mochero_M34_Sin_Bobos_PRO_v2.jpg",
+        "1_A2ZnJmoYDKB67GMFcXvKMmyle7JtFVr",
+        "https://drive.google.com/file/d/1_A2ZnJmoYDKB67GMFcXvKMmyle7JtFVr/view",
+        "output\\Lote_Prueba_Diario\\688_Traje_Mochero_M34_Sin_Bobos_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate torneado y base circular de madera limpia (sin mano superior izquierda ni alfombra/zócalo), blusa amarillo pálido con bordados de olas terracota y falda mochera naranja/teja plisada extendida con espirales amarillo/blanco y blonda floral en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1X8hw5xn9fa-9C7zvAujPOSM_XUhjXtUs\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_A2ZnJmoYDKB67GMFcXvKMmyle7JtFVr\")"
+      ],
+      [
+        "90",
+        "2026-11-30 13:09:49",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje mochero / Traje Mochero Manga corta falda 1 bobos",
+        "IMG_6405.JPG",
+        "https://drive.google.com/file/d/1E5STV-XkHFSFAZlGD1bHD3uEum7IgtLk/view",
+        "699_Traje_Mochero_MCorta_Falda_1_Bobo_PRO_v2.jpg",
+        "10dxRdszwD7PzVIOB_mZAGk6V83feYMt4",
+        "https://drive.google.com/file/d/10dxRdszwD7PzVIOB_mZAGk6V83feYMt4/view",
+        "output\\Lote_Prueba_Diario\\699_Traje_Mochero_MCorta_Falda_1_Bobo_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano y base circular de madera, blusa blanca bordada en verde esmeralda con bordes festoneados, pretina y falda mochera verde esmeralda satinada con alforzas, encaje amarillo y plisado inferior con espirales amarillas/verdes en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1E5STV-XkHFSFAZlGD1bHD3uEum7IgtLk\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/10dxRdszwD7PzVIOB_mZAGk6V83feYMt4\")"
+      ]
+    ]
+  }
+]

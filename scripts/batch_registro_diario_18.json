@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A102:O106",
+    "data": [
+      [
+        "101",
+        "2026-12-03 13:15:20",
+        "Fotos catalogo / Para ella / Blusa / Tradicional / Blusa bordada / Blusa Piurana bordada con pasacintas / Blusa piurana bordada con pasacintas turquesa con fucsia",
+        "1",
+        "https://drive.google.com/file/d/1vNOUuQ8nwY6OqmHuw2oov3XiTfyk5l8q/view",
+        "787_Blusa_Piurana_Pasacintas_Turquesa_Fucsia_PRO_v2.jpg",
+        "1-Qy97E9mkPe_H7MKxaFKHxmsHNc4VOCR",
+        "https://drive.google.com/file/d/1-Qy97E9mkPe_H7MKxaFKHxmsHNc4VOCR/view",
+        "output\\Lote_Prueba_Diario\\787_Blusa_Piurana_Pasacintas_Turquesa_Fucsia_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_18_787 (100/100): Sujeto intacto maniquí clásico blanco con perilla torneada en encuadre cortado original (sin mural MP ni losetas), blusa piurana turquesa con cuello festoneado fucsia, bordado floral fucsia/rosa/lila, pasacintas y volantes plisados fucsia, pretina y falda satinada turquesa en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1vNOUuQ8nwY6OqmHuw2oov3XiTfyk5l8q\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1-Qy97E9mkPe_H7MKxaFKHxmsHNc4VOCR\")"
+      ],
+      [
+        "102",
+        "2026-12-03 13:15:20",
+        "Fotos catalogo / Para ella / Blusa / Tradicional / Blusa bordada / Blusa Piurana bordada con pasacintas / Blusa piurana bordada con pasacintas uva con lila",
+        "1",
+        "https://drive.google.com/file/d/1yMztALWYfMn4hN6mWniiLV7sqv6IL-tN/view",
+        "791_Blusa_Piurana_Pasacintas_Uva_Lila_PRO_v2.jpg",
+        "1m9BXcKldA3Ng1p_947wKz9jQjob96IHX",
+        "https://drive.google.com/file/d/1m9BXcKldA3Ng1p_947wKz9jQjob96IHX/view",
+        "output\\Lote_Prueba_Diario\\791_Blusa_Piurana_Pasacintas_Uva_Lila_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_18_791 (100/100): Sujeto intacto maniquí clásico blanco con remate plano de madera y alfiler dorado en encuadre cortado original (sin mural MP ni losetas), blusa piurana uva oscuro con bordado floral lila, pasacintas blanco, volantes plisados uva y falda blanca/lila bordada en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1yMztALWYfMn4hN6mWniiLV7sqv6IL-tN\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1m9BXcKldA3Ng1p_947wKz9jQjob96IHX\")"
+      ],
+      [
+        "103",
+        "2026-12-03 13:15:20",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Color Entero",
+        "1",
+        "https://drive.google.com/file/d/1qL6hPVAX49gLdhvByYL-ReJpdzZBU3x-/view",
+        "812_Falda_Shantung_Color_Entero_PRO_v2.jpg",
+        "1NM9Grxf5S9Phgv04xt93XyjoPy1AMOUU",
+        "https://drive.google.com/file/d/1NM9Grxf5S9Phgv04xt93XyjoPy1AMOUU/view",
+        "output\\Lote_Prueba_Diario\\812_Falda_Shantung_Color_Entero_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_18_812 (100/100): Sujeto intacto maniquí clásico blanco con 3 alfileres dorados y base de madera (sin pared de ladrillo ni alfombra), blusa blanca bordada azul marino y falda shantung azul marino entero con alforzas, bobo recogido y vuelo plisado vertical en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1qL6hPVAX49gLdhvByYL-ReJpdzZBU3x-\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1NM9Grxf5S9Phgv04xt93XyjoPy1AMOUU\")"
+      ],
+      [
+        "104",
+        "2026-12-03 13:15:20",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "1",
+        "https://drive.google.com/file/d/1tHGoV7onrlcROpNxAQRT8_r6_r7I9dVf/view",
+        "818_Falda_Shantung_Dos_Colores_PRO_v2.jpg",
+        "1EB_RkQtQn1FANbHBb3A8jaJ_IdMY9U-F",
+        "https://drive.google.com/file/d/1EB_RkQtQn1FANbHBb3A8jaJ_IdMY9U-F/view",
+        "output\\Lote_Prueba_Diario\\818_Falda_Shantung_Dos_Colores_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_18_818 (92.5/100): Sujeto intacto maniquí clásico blanco con alfiler dorado y base de madera, blusa azul petróleo con encaje floral y mangas de tul negro limpio, y falda shantung azul petróleo extendida en abanico con bobo de ribete dorado y doble vuelo plisado azul/dorado en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1tHGoV7onrlcROpNxAQRT8_r6_r7I9dVf\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1EB_RkQtQn1FANbHBb3A8jaJ_IdMY9U-F\")"
+      ],
+      [
+        "105",
+        "2026-12-03 13:15:20",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda Tafeta Licrada / Falda Tafeta Licrada de Dos Colores",
+        "1",
+        "https://drive.google.com/file/d/1Hwt4zMIb15NsI5Zpd9Rein_VCzz726Vi/view",
+        "847_Falda_Tafeta_Licrada_Dos_Colores_PRO_v2.jpg",
+        "1hBzob3ybfo6m7AaNSpizov0q5reO8G9Q",
+        "https://drive.google.com/file/d/1hBzob3ybfo6m7AaNSpizov0q5reO8G9Q/view",
+        "output\\Lote_Prueba_Diario\\847_Falda_Tafeta_Licrada_Dos_Colores_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_18_847 (100/100): Sujeto intacto maniquí clásico blanco con 3 alfileres dorados (sin pared de ladrillo ni alfombra), blusa blanca de encaje broderie, faja acanalada guinda/blanco perla/dorado y falda tafeta licrada guinda con alforzas, bobo claro y vuelo plisado vertical en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Hwt4zMIb15NsI5Zpd9Rein_VCzz726Vi\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1hBzob3ybfo6m7AaNSpizov0q5reO8G9Q\")"
+      ]
+    ]
+  }
+]

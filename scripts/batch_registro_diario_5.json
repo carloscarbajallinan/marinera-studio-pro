@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A37:O41",
+    "data": [
+      [
+        "36",
+        "2026-11-12 13:09:13",
+        "Fotos catalogo / Para ella / Accesorios / Juego de Collar y Aretes para Marinera",
+        "4.3 collar.jpg",
+        "https://drive.google.com/file/d/1NmEIWiA8TyTKPcNGyRE8Iaao4gpytXpM/view",
+        "4_3_collar_filigrana_PRO_v2.jpg",
+        "1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI",
+        "https://drive.google.com/file/d/1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI/view",
+        "output\\Lote_Prueba_Diario\\4_3_collar_filigrana_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto filigrana en oro fino y aretes a juego preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1NmEIWiA8TyTKPcNGyRE8Iaao4gpytXpM\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI\")"
+      ],
+      [
+        "37",
+        "2026-11-12 13:09:13",
+        "Fotos catalogo / Para ella / Accesorios / Juego de Collar y Aretes para Marinera",
+        "4.4 collar.jpg",
+        "https://drive.google.com/file/d/11XY2eIKEefK7HrUiTeaLIGAKjKvBnTAw/view",
+        "4_4_collar_filigrana_PRO_v2.jpg",
+        "1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_",
+        "https://drive.google.com/file/d/1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_/view",
+        "output\\Lote_Prueba_Diario\\4_4_collar_filigrana_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto filigrana de oro trujillano preservada fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11XY2eIKEefK7HrUiTeaLIGAKjKvBnTAw\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_\")"
+      ],
+      [
+        "38",
+        "2026-11-12 13:09:13",
+        "Fotos catalogo / Para ella / Accesorios / Tocados / Tocado con Peineta para Marinera",
+        "2 rojo.jpg",
+        "https://drive.google.com/file/d/1tUf6blYgy2HcaW2QOrwIVHbqSRa4_IFH/view",
+        "2_rojo_Tocado_Peineta_PRO_v2.jpg",
+        "1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA",
+        "https://drive.google.com/file/d/1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA/view",
+        "output\\Lote_Prueba_Diario\\2_rojo_Tocado_Peineta_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto flor roja norteña y peineta de concurso preservadas fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1tUf6blYgy2HcaW2QOrwIVHbqSRa4_IFH\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA\")"
+      ],
+      [
+        "39",
+        "2026-11-12 13:09:13",
+        "Fotos catalogo / Para ella / Accesorios / Tocados / Tocado con Peineta para Marinera",
+        "7.1 fucsia primaveral.jpg",
+        "https://drive.google.com/file/d/1XIbPC1ATtWF6kFzqtRy3rBno52ZNvvYG/view",
+        "7_1_fucsia_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG",
+        "https://drive.google.com/file/d/1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG/view",
+        "output\\Lote_Prueba_Diario\\7_1_fucsia_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto diseño fucsia primaveral y peineta artesanal preservadas fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1XIbPC1ATtWF6kFzqtRy3rBno52ZNvvYG\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG\")"
+      ],
+      [
+        "40",
+        "2026-11-12 13:09:13",
+        "Fotos catalogo / Para ella / Accesorios / Tocados / Tocado con Peineta para Marinera",
+        "9.1 barnie primaveral.jpg",
+        "https://drive.google.com/file/d/1XpNKU4T9RNHCmQPumQ4ragHVRu-HxlYG/view",
+        "9_1_barnie_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms",
+        "https://drive.google.com/file/d/1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms/view",
+        "output\\Lote_Prueba_Diario\\9_1_barnie_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto diseño barnie primaveral y peineta artesanal preservadas fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1XpNKU4T9RNHCmQPumQ4ragHVRu-HxlYG\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms\")"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A52:O56",
+    "data": [
+      [
+        "51",
+        "2026-11-19 13:52:28",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Vino con cinta perla",
+        "1",
+        "https://drive.google.com/file/d/18z6VK2jXM4sS2k12cQHHrD0pQaMZ-h2B/view",
+        "448_Falda_Razo_Vino_cinta_perla_PRO_v2.jpg",
+        "1lrWxS9vyyH2FrKqb1sY7C0uVc1TbcoTS",
+        "https://drive.google.com/file/d/1lrWxS9vyyH2FrKqb1sY7C0uVc1TbcoTS/view",
+        "output\\Lote_Prueba_Diario\\448_Falda_Razo_Vino_cinta_perla_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada pavos rojos, faja rayada vino/blanco y falda de raso vino con cinta perla y bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/18z6VK2jXM4sS2k12cQHHrD0pQaMZ-h2B\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1lrWxS9vyyH2FrKqb1sY7C0uVc1TbcoTS\")"
+      ],
+      [
+        "52",
+        "2026-11-19 13:52:28",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Vino Entero",
+        "1",
+        "https://drive.google.com/file/d/1CdnPdLXhU2EcWPOhaG_bRtpz-0hCFcCA/view",
+        "453_Falda_Razo_Vino_Entero_PRO_v2.jpg",
+        "1OzSvCYLWugrhuaOneQHIQKETgtlhV-GF",
+        "https://drive.google.com/file/d/1OzSvCYLWugrhuaOneQHIQKETgtlhV-GF/view",
+        "output\\Lote_Prueba_Diario\\453_Falda_Razo_Vino_Entero_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada pavos rojos, faja rayada vino/blanco y falda de raso vino entero con bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1CdnPdLXhU2EcWPOhaG_bRtpz-0hCFcCA\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1OzSvCYLWugrhuaOneQHIQKETgtlhV-GF\")"
+      ],
+      [
+        "53",
+        "2026-11-19 13:52:28",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle de Aplicación de Bruselas",
+        "1",
+        "https://drive.google.com/file/d/1oPJrqpg-xw4AFIKuOrhMsoZCFut3NU5D/view",
+        "458_Falda_Prof_Bruselas_PRO_v2.jpg",
+        "1L5G3mV8snmjFvTF-tE7NhC4QMcyi9Vcu",
+        "https://drive.google.com/file/d/1L5G3mV8snmjFvTF-tE7NhC4QMcyi9Vcu/view",
+        "output\\Lote_Prueba_Diario\\458_Falda_Prof_Bruselas_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa roja mangas translúcidas y falda profesional roja de raso con aplicaciones florales Bruselas crema/dorado y bobo bicolor sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1oPJrqpg-xw4AFIKuOrhMsoZCFut3NU5D\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1L5G3mV8snmjFvTF-tE7NhC4QMcyi9Vcu\")"
+      ],
+      [
+        "54",
+        "2026-11-19 13:52:28",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle de Aplicación de Vipiur",
+        "1",
+        "https://drive.google.com/file/d/1T5FBFxBib_F3MQptFgPZ75YBS6YEoS5a/view",
+        "478_Falda_Prof_Vipiur_PRO_v2.jpg",
+        "1fO_13vrmJNyHgDQdPfbE8gmWNckzeZau",
+        "https://drive.google.com/file/d/1fO_13vrmJNyHgDQdPfbE8gmWNckzeZau/view",
+        "output\\Lote_Prueba_Diario\\478_Falda_Prof_Vipiur_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa fucsia encaje guipur y falda profesional fucsia satinada con volante, encaje guipur festoneado y bobo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1T5FBFxBib_F3MQptFgPZ75YBS6YEoS5a\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1fO_13vrmJNyHgDQdPfbE8gmWNckzeZau\")"
+      ],
+      [
+        "55",
+        "2026-11-19 13:52:28",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle en bobo bordado",
+        "1",
+        "https://drive.google.com/file/d/1a9nX_ClkuCdtKdAWIoP_AZrh2J-dTOaw/view",
+        "486_Falda_Prof_Bobo_Bordado_PRO_v2.jpg",
+        "1LlpjZTXZX0DMS2tcmTHnVhHqRfYSM6N-",
+        "https://drive.google.com/file/d/1LlpjZTXZX0DMS2tcmTHnVhHqRfYSM6N-/view",
+        "output\\Lote_Prueba_Diario\\486_Falda_Prof_Bobo_Bordado_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto y encuadre detalle intactos de traje verde esmeralda con encaje azul cobalto y falda con bobo plisado bordado bicolor sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1a9nX_ClkuCdtKdAWIoP_AZrh2J-dTOaw\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1LlpjZTXZX0DMS2tcmTHnVhHqRfYSM6N-\")"
+      ]
+    ]
+  }
+]

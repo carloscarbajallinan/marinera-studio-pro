@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A97:O101",
+    "data": [
+      [
+        "96",
+        "2026-12-02 13:10:12",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje Morrope / Traje Mórrope de Lambayeque Verde",
+        "1",
+        "https://drive.google.com/file/d/1FKrL_lYWd7dBVF4ehkcVJeNe8Dxtfy1q/view",
+        "752_Traje_Morrope_Lambayeque_Verde_PRO_v2.jpg",
+        "1H9CfxJLSZqsalj-_s2NE3Li87bm2JNtG",
+        "https://drive.google.com/file/d/1H9CfxJLSZqsalj-_s2NE3Li87bm2JNtG/view",
+        "output\\Lote_Prueba_Diario\\752_Traje_Morrope_Lambayeque_Verde_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate torneado y cinta rosa con alfileres (sin pared, zócalo ni alfombra peluda), vestido tradicional Mórrope crema/marfil con cuello plisado, bordado verde central en pecho, mangas largas con flores y espirales verdes y encaje, peplum y falda plisada con doble borde verde en el ruedo y sombra de contacto en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1FKrL_lYWd7dBVF4ehkcVJeNe8Dxtfy1q\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1H9CfxJLSZqsalj-_s2NE3Li87bm2JNtG\")"
+      ],
+      [
+        "97",
+        "2026-12-02 13:10:12",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje piurano / Traje Piurano Tradicional de Terciopelo",
+        "1",
+        "https://drive.google.com/file/d/1djULJhg7VWC5ELntAJ8Hpclh31ojWzNU/view",
+        "759_Traje_Piurano_Terciopelo_PRO_v2.jpg",
+        "1xhvtSPLK5IIBjg-KWc1VNlFWpgz6wHu0",
+        "https://drive.google.com/file/d/1xhvtSPLK5IIBjg-KWc1VNlFWpgz6wHu0/view",
+        "output\\Lote_Prueba_Diario\\759_Traje_Piurano_Terciopelo_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con línea rosa y dos botones brillantes en encuadre cortado original, blusa blanca piurana con ribetes y cintas de terciopelo rojo/guinda, pasacintas, encaje calado blanco en volantes y puños, lazos rojos, faja roja acanalada y falda negra satinada en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1djULJhg7VWC5ELntAJ8Hpclh31ojWzNU\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1xhvtSPLK5IIBjg-KWc1VNlFWpgz6wHu0\")"
+      ],
+      [
+        "98",
+        "2026-12-02 13:10:12",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Tradicional / Traje piurano / Traje Piurano Tradicional Doble Pasacintas",
+        "1",
+        "https://drive.google.com/file/d/1jokzoNCk4oq0xp2dwgQSjd1XrsEGNlB4/view",
+        "770_Traje_Piurano_Doble_Pasacintas_PRO_v2.jpg",
+        "1Arr_ins73RwKn3lfFxC5p3wdsyXDQjkU",
+        "https://drive.google.com/file/d/1Arr_ins73RwKn3lfFxC5p3wdsyXDQjkU/view",
+        "output\\Lote_Prueba_Diario\\770_Traje_Piurano_Doble_Pasacintas_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano circular de madera y 3 botones dorados en encuadre cortado original (sin esquina de pared ni zócalo), blusa piurana a rayas rojas y blancas con doble pasacintas rojo/blanco, lacitos y cintas colgantes, encaje calado blanco, faja roja acanalada y falda negra satinada en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1jokzoNCk4oq0xp2dwgQSjd1XrsEGNlB4\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Arr_ins73RwKn3lfFxC5p3wdsyXDQjkU\")"
+      ],
+      [
+        "99",
+        "2026-12-02 13:10:12",
+        "Fotos catalogo / Para ella / Blusa / Elegante / Blusa con cola / Blusa con cola encaje / Manga 3/4 con dos bobos",
+        "1",
+        "https://drive.google.com/file/d/1XHEdO_J84x5XlvHZF8ZwXDBponF8guy-/view",
+        "780_Blusa_Cola_Encaje_M34_Dos_Bobos_PRO_v2.jpg",
+        "1ozeUob_reQyRdcKbms3Z866Q_7Kykg3y",
+        "https://drive.google.com/file/d/1ozeUob_reQyRdcKbms3Z866Q_7Kykg3y/view",
+        "output\\Lote_Prueba_Diario\\780_Blusa_Cola_Encaje_M34_Dos_Bobos_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con perilla de madera torneada en encuadre cortado original, blusa lila satinada con bordados florales plateados/lila en relieve, mangas 3/4 abullonadas con encaje morado oscuro y doble bobo plisado (lila y morado oscuro), faja satinada morado oscuro, cola/peplum abierta con encaje y falda lila con alforzas en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1XHEdO_J84x5XlvHZF8ZwXDBponF8guy-\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ozeUob_reQyRdcKbms3Z866Q_7Kykg3y\")"
+      ],
+      [
+        "100",
+        "2026-12-02 13:10:12",
+        "Fotos catalogo / Para ella / Blusa / Elegante / Blusa con cola / Blusa con cola encaje / Manga larga con transparencia",
+        "1",
+        "https://drive.google.com/file/d/1XFIbANDgvXWXfwsA4v2PjMYYO7230Ah5/view",
+        "783_Blusa_Cola_Encaje_MLarga_Transparencia_PRO_v2.jpg",
+        "1_Rbp_YsHD08r1N0HUOCz-7AQzFgKsPQU",
+        "https://drive.google.com/file/d/1_Rbp_YsHD08r1N0HUOCz-7AQzFgKsPQU/view",
+        "output\\Lote_Prueba_Diario\\783_Blusa_Cola_Encaje_MLarga_Transparencia_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí crema con remate plano de madera y alfiler dorado (mural MP y piso de losetas eliminados al 100%, incluso tras el tul), blusa blanca con escote en V/corazón, aplicaciones de encaje floral blanco, mangas largas de tul transparente bordado, pretina bordada, peplum/cola redondeada y falda satinada con alforzas en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1XFIbANDgvXWXfwsA4v2PjMYYO7230Ah5\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_Rbp_YsHD08r1N0HUOCz-7AQzFgKsPQU\")"
+      ]
+    ]
+  }
+]

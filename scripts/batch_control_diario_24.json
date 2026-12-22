@@ -1,0 +1,82 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F810:M810",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Faldas de Ensayo de razo 1 bobo pro / Falda para Ensayo de Razo - Rosada con cinta blanca_Pro / Para sacar el color_Pro",
+        "809_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "19UuA4iB3bOyaXjEX5kBxrzL2q50lGej3",
+        "https://drive.google.com/file/d/19UuA4iB3bOyaXjEX5kBxrzL2q50lGej3/view",
+        "Prompt Auditado LOTE_24_809_20261217 (v1, 100/100): Falda plisada de razo rosado con alforzas horizontales, cinta blanca recogida y bobo plisado intactos en encuadre exacto cintura abajo sin outpainting ni baldosas en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1E56b8iD5nOyIGxHlvUlEzcu1XctKmnXK\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/19UuA4iB3bOyaXjEX5kBxrzL2q50lGej3\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F811:M811",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Faldas de Ensayo de razo 1 bobo pro / Falda para Ensayo de Razo - Rosada con cinta blanca_Pro / Para sacar el color_Pro",
+        "810_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "1wTPkJaR2ESsIKEXE0_zq0WeIzfwRNwRT",
+        "https://drive.google.com/file/d/1wTPkJaR2ESsIKEXE0_zq0WeIzfwRNwRT/view",
+        "Prompt Auditado LOTE_24_810_20261217 (v2, 100/100): Conjunto doblado intacto (prenda blanca, faja rayada rosada/blanco perlado, pañuelo bordado con pavos reales rosados y falda de razo rosado con cinta blanca) sin etiqueta '10' ni mesa en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1JFUHesJtXxlLPH2ybz05_uVnXT-3fbxf\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1wTPkJaR2ESsIKEXE0_zq0WeIzfwRNwRT\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F816:M816",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Recogida_Pro / Falda shantung_Pro / Falda Shantung de Color Entero_Pro",
+        "815_Falda_Shantung_Color_Entero_4_PRO_v2.jpg",
+        "1dwYGmfVlJwaZBviZG2qPMlvawhFsurpk",
+        "https://drive.google.com/file/d/1dwYGmfVlJwaZBviZG2qPMlvawhFsurpk/view",
+        "Prompt Auditado LOTE_24_815_20261217 (v1, 100/100): Maniquí clásico y vestido completo de shantung celeste con pechera plisada y encaje blanco intactos, sin mural pintado, baldosas ni tela suelta del piso en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1uRQCyIpoZWb3tXyln1TAMFZOpvZtuL5i\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1dwYGmfVlJwaZBviZG2qPMlvawhFsurpk\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F817:M817",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Recogida_Pro / Falda shantung_Pro / Falda Shantung de Color Entero_Pro",
+        "816_Falda_Shantung_Color_Entero_5_PRO_v2.jpg",
+        "1hrAnDQeoLMJco6juhHRviYDRRaAQkca5",
+        "https://drive.google.com/file/d/1hrAnDQeoLMJco6juhHRviYDRRaAQkca5/view",
+        "Prompt Auditado LOTE_24_816_20261217 (v1, 100/100): Maniquí clásico con blusa blanca de encaje bordado y falda de shantung fucsia con alforzas y bobo plisado aislado limpiamente sin perchero metálico, chal turquesa ni alfombra en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1xT6y5zDaHsSno1XA_lsfCjSJPdABqv7l\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1hrAnDQeoLMJco6juhHRviYDRRaAQkca5\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F818:M818",
+    "data": [
+      [
+        "COMPLETADO",
+        "Fotos catalogo PRO / Para ella_Pro / Falda_Pro / Falda Profesional_Pro / Falda Profesional Recogida_Pro / Falda shantung_Pro / Falda Shantung de Color Entero_Pro",
+        "817_Falda_Shantung_Color_Entero_6_PRO_v2.jpg",
+        "1v0uN7Fc2mboAVsJ-z7zgF1fHP2UAqmFL",
+        "https://drive.google.com/file/d/1v0uN7Fc2mboAVsJ-z7zgF1fHP2UAqmFL/view",
+        "Prompt Auditado LOTE_24_817_20261217 (v1, 100/100): Ambos maniquíes y conjuntos completos (blusa blanca con falda shantung amarillo oro y blusa roja de encaje con falda shantung roja) intactos sin alfombra, zócalo ni paredes en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1RjJ38pGnvG22HcJVBAZtAfSIsCn-TeLP\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1v0uN7Fc2mboAVsJ-z7zgF1fHP2UAqmFL\")"
+      ]
+    ]
+  }
+]

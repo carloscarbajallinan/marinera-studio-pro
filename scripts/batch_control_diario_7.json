@@ -1,0 +1,107 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F403:I403",
+    "data": [
+      [
+        "COMPLETADO",
+        "402_Falda_Razo_Azul_Marino_cinta_blanca_PRO_v2.jpg",
+        "1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5",
+        "https://drive.google.com/file/d/1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L403",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Z3rgrJz7BURNzCwMsUyUtTbl1izUB5u5\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F409:I409",
+    "data": [
+      [
+        "COMPLETADO",
+        "408_Falda_Razo_Azul_Marino_Entero_PRO_v2.jpg",
+        "1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP",
+        "https://drive.google.com/file/d/1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L409",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ANWwhjI3GcNi6aBgn7wgv8-LpsKF3zjP\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F428:I428",
+    "data": [
+      [
+        "COMPLETADO",
+        "427_Falda_Razo_Negro_cinta_blanca_PRO_v2.jpg",
+        "1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx",
+        "https://drive.google.com/file/d/1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L428",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1MSFUDfAOQuBT7neuZIHejCvwHXv8mVmx\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F433:I433",
+    "data": [
+      [
+        "COMPLETADO",
+        "432_Falda_Razo_Negro_Entero_PRO_v2.jpg",
+        "1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r",
+        "https://drive.google.com/file/d/1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L433",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bRVOZMlrN_eX5pO8ELYGr9pIBRmabN-r\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F441:I441",
+    "data": [
+      [
+        "COMPLETADO",
+        "440_Falda_Razo_Verde_Jade_cinta_blanca_PRO_v2.jpg",
+        "1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H",
+        "https://drive.google.com/file/d/1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L441",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1sw5rg2VNM1oBDYe7S9_pNX0UMeOT6R1H\")"
+      ]
+    ]
+  }
+]

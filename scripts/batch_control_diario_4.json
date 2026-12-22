@@ -1,0 +1,107 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F161:I161",
+    "data": [
+      [
+        "COMPLETADO",
+        "3_2_Manto_de_leche_PRO_v2.jpg",
+        "1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V",
+        "https://drive.google.com/file/d/1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L161",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1PVRup9hLPer-IazOPPQIHBNu7KrcGU_V\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F208:I208",
+    "data": [
+      [
+        "COMPLETADO",
+        "4_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir",
+        "https://drive.google.com/file/d/1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L208",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1k_DqAy9GYvetuG0f0_CEyXj0VTYLc8ir\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F43:I43",
+    "data": [
+      [
+        "COMPLETADO",
+        "4_2_collar_filigrana_PRO_v2.jpg",
+        "1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB",
+        "https://drive.google.com/file/d/1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L43",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1HCYLpwOI7YSftWgBJ3BHZd91aGpI5AiB\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F162:I162",
+    "data": [
+      [
+        "COMPLETADO",
+        "5_1_MANTO_DE_LECHE_PRO_v2.jpg",
+        "1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG",
+        "https://drive.google.com/file/d/1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L162",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_MrNaV_1VHY_QnV3R9DeFlDUiA60absG\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F209:I209",
+    "data": [
+      [
+        "COMPLETADO",
+        "5_1_Tocado_Latex_Pedreria_PRO_v2.jpg",
+        "1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo",
+        "https://drive.google.com/file/d/1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L209",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1w8P64Sb4JSgRchkUkw5s3rqMetNGogYo\")"
+      ]
+    ]
+  }
+]

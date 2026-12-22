@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A107:O111",
+    "data": [
+      [
+        "106",
+        "2026-12-04 13:10:08",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Color Entero",
+        "2",
+        "https://drive.google.com/file/d/1AqGrP_f-c2TG4Zi7XyZzLj0eC0vtXzLJ/view",
+        "813_Falda_Shantung_Color_Entero_2_PRO_v2.jpg",
+        "17vrnCG2yQYx2YfEIt3aRTqBpkseeOQJp",
+        "https://drive.google.com/file/d/17vrnCG2yQYx2YfEIt3aRTqBpkseeOQJp/view",
+        "output\\Lote_Prueba_Diario\\813_Falda_Shantung_Color_Entero_2_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_19_813 (100/100): Sujeto intacto maniquí clásico blanco con remate torneado de madera, ramillete floral vino/rosa, blusa blanca de encaje manga larga y falda shantung rojo oscuro satinado con alforzas, bobo recogido y vuelo plisado sobre base de madera en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1AqGrP_f-c2TG4Zi7XyZzLj0eC0vtXzLJ\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/17vrnCG2yQYx2YfEIt3aRTqBpkseeOQJp\")"
+      ],
+      [
+        "107",
+        "2026-12-04 13:10:08",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda shantung / Falda Shantung de Dos Colores",
+        "2",
+        "https://drive.google.com/file/d/1ZPu0c3ADH3HGTX5Is2z3nrc4JYHB2T_Z/view",
+        "822_Falda_Shantung_Dos_Colores_2_PRO_v2.jpg",
+        "1-qJMbD7wAcZPOC9ILyiDtSxlzT1_nW6o",
+        "https://drive.google.com/file/d/1-qJMbD7wAcZPOC9ILyiDtSxlzT1_nW6o/view",
+        "output\\Lote_Prueba_Diario\\822_Falda_Shantung_Dos_Colores_2_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_19_822 (100/100): Toma de detalle en encuadre cortado original (sin letras amarillas ni losetas) de falda shantung azul petróleo con alforzas, bobo de ribete dorado trenzado y doble vuelo plisado azul petróleo/dorado sobre base circular de madera en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ZPu0c3ADH3HGTX5Is2z3nrc4JYHB2T_Z\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1-qJMbD7wAcZPOC9ILyiDtSxlzT1_nW6o\")"
+      ],
+      [
+        "108",
+        "2026-12-04 13:10:08",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda Tafeta Licrada / Falda Tafeta Licrada de Color Entero",
+        "1",
+        "https://drive.google.com/file/d/1WB62mdwmyuwXoICEEZnOQWMcyqfW29f_/view",
+        "830_Falda_Tafeta_Licrada_Color_Entero_1_PRO_v2.jpg",
+        "11xGjpztPSw3S0G8WQbGkAsjC-Pnk2Xo7",
+        "https://drive.google.com/file/d/11xGjpztPSw3S0G8WQbGkAsjC-Pnk2Xo7/view",
+        "output\\Lote_Prueba_Diario\\830_Falda_Tafeta_Licrada_Color_Entero_1_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_19_830 (100/100): Sujeto intacto maniquí clásico blanco con remate plano de madera y 3 alfileres dorados, blusa blanca escote cuadrado festoneado con bordado floral rojo vivo y falda tafeta licrada rojo vivo satinado con alforzas, bobo recogido y vuelo plisado sobre base de madera en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1WB62mdwmyuwXoICEEZnOQWMcyqfW29f_\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11xGjpztPSw3S0G8WQbGkAsjC-Pnk2Xo7\")"
+      ],
+      [
+        "109",
+        "2026-12-04 13:10:08",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda Tafeta Licrada / Falda Tafeta Licrada de Color Entero",
+        "2",
+        "https://drive.google.com/file/d/18LtGA6Wz56hXwIoA7ZnGbR2FaFotFfhk/view",
+        "839_Falda_Tafeta_Licrada_Color_Entero_2_PRO_v2.jpg",
+        "1QY3C8W6pz13NEfbvjqHHrDBr1xG8GFx2",
+        "https://drive.google.com/file/d/1QY3C8W6pz13NEfbvjqHHrDBr1xG8GFx2/view",
+        "output\\Lote_Prueba_Diario\\839_Falda_Tafeta_Licrada_Color_Entero_2_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_19_839 (100/100): Sujeto intacto maniquí clásico blanco con remate plano de madera, ramillete floral celeste/azul, blusa blanca satinada con encaje y mangas de tul bordado, y falda tafeta licrada azul eléctrico satinado con alforzas, bobo recogido y vuelo plisado en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/18LtGA6Wz56hXwIoA7ZnGbR2FaFotFfhk\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1QY3C8W6pz13NEfbvjqHHrDBr1xG8GFx2\")"
+      ],
+      [
+        "110",
+        "2026-12-04 13:10:08",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Recogida / Falda Tafeta Licrada / Falda Tafeta Licrada de Dos Colores",
+        "2",
+        "https://drive.google.com/file/d/1CvhtgH1Z5XV-HLA-QTB3PG7iiqGNFqRo/view",
+        "856_Falda_Tafeta_Licrada_Dos_Colores_2_PRO_v2.jpg",
+        "1BLlGZAWcaf9nAtlbBcLzkZ9onB7XQ2FN",
+        "https://drive.google.com/file/d/1BLlGZAWcaf9nAtlbBcLzkZ9onB7XQ2FN/view",
+        "output\\Lote_Prueba_Diario\\856_Falda_Tafeta_Licrada_Dos_Colores_2_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_19_856 (100/100): Sujeto intacto maniquí clásico blanco en encuadre cortado original a mitad del cuello, blusa blanca bordada multicolor de pavos reales fucsia, faja acanalada fucsia/blanco perla y falda tafeta licrada fucsia con alforzas, bobo y doble vuelo plisado fucsia/blanco perla en fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1CvhtgH1Z5XV-HLA-QTB3PG7iiqGNFqRo\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1BLlGZAWcaf9nAtlbBcLzkZ9onB7XQ2FN\")"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A122:O126",
+    "data": [
+      [
+        "121",
+        "2026-12-14 16:22:00",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Azul Eléctrico con cinta blanca / Para sacar el color",
+        "1f8f47ea-7187-45d6-b6ed-383bed8ee945.JPG",
+        "https://drive.google.com/file/d/1bQ8CSUtL0VmDebJ4vFkTavOCVlJTJQgl/view",
+        "795_Falda_Razo_Azul_Electrico_Cinta_Blanca_PRO_v2.jpg",
+        "1DJubFHNDAiPX-aAY2G4akg42h3U_ZT--",
+        "https://drive.google.com/file/d/1DJubFHNDAiPX-aAY2G4akg42h3U_ZT--/view",
+        "output\\Lote_Prueba_Diario\\795_Falda_Razo_Azul_Electrico_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_22_795_20261214 (v1, 100/100): Falda de ensayo de razo azul eléctrico colgada con alforzas, cinta blanca recogida y plisado con ribete blanco aislada limpiamente sin rack, prenda guinda, mano, textos ni logo MP en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bQ8CSUtL0VmDebJ4vFkTavOCVlJTJQgl\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1DJubFHNDAiPX-aAY2G4akg42h3U_ZT--\")"
+      ],
+      [
+        "122",
+        "2026-12-14 16:22:00",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Coral con cinta blanca / Para sacar el color",
+        "7a315567-541e-4841-ab62-4f08c6347a55.jpg",
+        "https://drive.google.com/file/d/1FlPaFq75Ak-ohsWIgOgLNoz-5gt0zrTf/view",
+        "797_Falda_Razo_Coral_Cinta_Blanca_PRO_v2.jpg",
+        "1bmzMSyqE2tmQ72MmnUhaGWnKim27tK8o",
+        "https://drive.google.com/file/d/1bmzMSyqE2tmQ72MmnUhaGWnKim27tK8o/view",
+        "output\\Lote_Prueba_Diario\\797_Falda_Razo_Coral_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_22_797_20261214 (v1, 100/100): Encuadre cerrado intacto de falda de ensayo de razo color coral con alforzas, cinta blanca recogida y vuelo plisado coral sin faldas adyacentes, gancho ni techo en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1FlPaFq75Ak-ohsWIgOgLNoz-5gt0zrTf\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bmzMSyqE2tmQ72MmnUhaGWnKim27tK8o\")"
+      ],
+      [
+        "123",
+        "2026-12-14 16:22:00",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Fucsia con cinta blanca / Para sacar el color",
+        "EBA60401-86BD-4AED-9A7C-6B8A4250B499_1_201_a.heic",
+        "https://drive.google.com/file/d/1FBUzbMWM6pP1YIut9OaIW__sKxyrmtH3/view",
+        "799_Falda_Razo_Fucsia_Cinta_Blanca_PRO_v2.jpg",
+        "1ZBJGxzTakAcT5dNiBdd_6Q2EAIn20B1c",
+        "https://drive.google.com/file/d/1ZBJGxzTakAcT5dNiBdd_6Q2EAIn20B1c/view",
+        "output\\Lote_Prueba_Diario\\799_Falda_Razo_Fucsia_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_22_799_20261214 (v1, 100/100): Maniquí intacto con blusa bordada de pavos reales, tocado floral fucsia, faja rayada, pañuelo bordado, falda de ensayo de razo fucsia con cinta blanca y plisado con ribete blanco sobre base de madera sin mural ni losetas en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1FBUzbMWM6pP1YIut9OaIW__sKxyrmtH3\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1ZBJGxzTakAcT5dNiBdd_6Q2EAIn20B1c\")"
+      ],
+      [
+        "124",
+        "2026-12-14 16:22:00",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rojo con cinta blanca / Para sacar el color",
+        "c8c144ed-c16f-4978-b4fe-eba40c050f1b.JPG",
+        "https://drive.google.com/file/d/1466-ZzFAZvBZCAw46yBDc2BKhfPlLiGh/view",
+        "803_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "1sUG4okGpKVDmkgw6R1qepM8brNhTXuHf",
+        "https://drive.google.com/file/d/1sUG4okGpKVDmkgw6R1qepM8brNhTXuHf/view",
+        "output\\Lote_Prueba_Diario\\803_Falda_Razo_Rojo_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_22_803_20261214 (v1, 100/100): Niña bailarina intacta con blusa blanca de perlas y amplia falda de razo rojo vivo con cinta blanca recogida y doble vuelo plisado con ribete blanco sin repisa ni piso rojo en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1466-ZzFAZvBZCAw46yBDc2BKhfPlLiGh\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1sUG4okGpKVDmkgw6R1qepM8brNhTXuHf\")"
+      ],
+      [
+        "125",
+        "2026-12-14 16:22:00",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rosada con cinta blanca / Para sacar el color",
+        "9c90e7d9-5991-47d5-b825-0fc9bd8eb074.JPG",
+        "https://drive.google.com/file/d/10eeSGeb4Bg7COmaf_dQCUn61k6VJ1cY5/view",
+        "807_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "130ubjGPVjmqvAEE_q2W64w26C_JLDbBo",
+        "https://drive.google.com/file/d/130ubjGPVjmqvAEE_q2W64w26C_JLDbBo/view",
+        "output\\Lote_Prueba_Diario\\807_Falda_Razo_Rosada_Cinta_Blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Auditado #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Prompt Auditado LOTE_22_807_20261214 (v2, 100/100): Niña bailarina intacta con pañuelo blanco calado, polo verde y falda de ensayo de razo rosada con alforzas, cinta blanca recogida y plisado con ribete blanco sin salón, espejos ni piso laminado en fondo liso #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/10eeSGeb4Bg7COmaf_dQCUn61k6VJ1cY5\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/130ubjGPVjmqvAEE_q2W64w26C_JLDbBo\")"
+      ]
+    ]
+  }
+]

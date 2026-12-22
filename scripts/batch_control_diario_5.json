@@ -1,0 +1,107 @@
+[
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F44:I44",
+    "data": [
+      [
+        "COMPLETADO",
+        "4_3_collar_filigrana_PRO_v2.jpg",
+        "1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI",
+        "https://drive.google.com/file/d/1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L44",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1_d5Vb1alts5Lo98F6cI4IgMAi9t_PcSI\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F42:I42",
+    "data": [
+      [
+        "COMPLETADO",
+        "4_4_collar_filigrana_PRO_v2.jpg",
+        "1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_",
+        "https://drive.google.com/file/d/1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L42",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1J_EMobiw6qzAndJWsQfSjXRhGKG86p4_\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F197:I197",
+    "data": [
+      [
+        "COMPLETADO",
+        "2_rojo_Tocado_Peineta_PRO_v2.jpg",
+        "1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA",
+        "https://drive.google.com/file/d/1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L197",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1LxSL09ByuHP-dJJe12CERVLsFMsNWxtA\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F202:I202",
+    "data": [
+      [
+        "COMPLETADO",
+        "7_1_fucsia_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG",
+        "https://drive.google.com/file/d/1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L202",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1mQANG7GfSb1MimHhL3o9DoBPVt8I-pxG\")"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!F204:I204",
+    "data": [
+      [
+        "COMPLETADO",
+        "9_1_barnie_primaveral_Tocado_Peineta_PRO_v2.jpg",
+        "1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms",
+        "https://drive.google.com/file/d/1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms/view"
+      ]
+    ]
+  },
+  {
+    "op": "write",
+    "range": "Control_Total_Fotos!L204",
+    "data": [
+      [
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1QOduW-4Ac2I2edh6n9u7KLs-OBDtw3ms\")"
+      ]
+    ]
+  }
+]

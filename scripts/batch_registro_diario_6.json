@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A42:O46",
+    "data": [
+      [
+        "41",
+        "2026-11-14 13:22:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Coral con cinta blanca",
+        "d72049af-014c-4a6e-ba54-fe1f0aaa1d4f.JPG",
+        "https://drive.google.com/file/d/1daSZANJ06M1oAoiGj3ax_UdSOUNYA856/view",
+        "d72049af_Falda_Razo_Coral_cinta_blanca_PRO_v2.jpg",
+        "1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY",
+        "https://drive.google.com/file/d/1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY/view",
+        "output\\Lote_Prueba_Diario\\d72049af_Falda_Razo_Coral_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto falda de raso color coral con bobo y cinta blanca preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1daSZANJ06M1oAoiGj3ax_UdSOUNYA856\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1UwMJDAiTeMp2XgWYUk7C0qU3N8MHyCcY\")"
+      ],
+      [
+        "42",
+        "2026-11-14 13:22:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Lila con cinta morada",
+        "34a63e97-ca37-416f-a826-5072902c2f56.JPG",
+        "https://drive.google.com/file/d/12XvgqScSlNtbTowfU28iaATUUUgvVS3m/view",
+        "34a63e97_Falda_Razo_Lila_cinta_morada_PRO_v2.jpg",
+        "1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu",
+        "https://drive.google.com/file/d/1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu/view",
+        "output\\Lote_Prueba_Diario\\34a63e97_Falda_Razo_Lila_cinta_morada_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto falda de raso color lila con bobo y cinta morada preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/12XvgqScSlNtbTowfU28iaATUUUgvVS3m\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1f_0tuWS6hjvzbn9tbJYrm9Ro-0vLgyEu\")"
+      ],
+      [
+        "43",
+        "2026-11-14 13:22:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Morada con cinta blanca",
+        "1841c6d0-b0f4-4115-b5c9-f989cfd4fdfa.JPG",
+        "https://drive.google.com/file/d/17j63s--nF7fAcBhwyIsYUcgxLMFeT1Kl/view",
+        "1841c6d0_Falda_Razo_Morada_cinta_blanca_PRO_v2.jpg",
+        "1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi",
+        "https://drive.google.com/file/d/1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi/view",
+        "output\\Lote_Prueba_Diario\\1841c6d0_Falda_Razo_Morada_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto falda de raso color morado señorial con bobo y cinta blanca preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/17j63s--nF7fAcBhwyIsYUcgxLMFeT1Kl\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1C1L_V5oI6WjSfZn3ahRJ-RPflhy4Qloi\")"
+      ],
+      [
+        "44",
+        "2026-11-14 13:22:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Rosada con cinta blanca",
+        "781c5a14-d75d-4991-9392-0b240317ddf0.JPG",
+        "https://drive.google.com/file/d/1XCIOIbk3BJYvR_wpCLwL23p-EsH68w4o/view",
+        "781c5a14_Falda_Razo_Rosada_cinta_blanca_PRO_v2.jpg",
+        "1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp",
+        "https://drive.google.com/file/d/1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp/view",
+        "output\\Lote_Prueba_Diario\\781c5a14_Falda_Razo_Rosada_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto falda de raso color rosa suave con bobo y cinta blanca preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1XCIOIbk3BJYvR_wpCLwL23p-EsH68w4o\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1RM1OvdEHlTAPVUvIZEF51F1chBw6dRZp\")"
+      ],
+      [
+        "45",
+        "2026-11-14 13:22:33",
+        "Fotos catalogo / Para ella / Falda / Falda de Ensayo / Faldas de Ensayo de razo 1 bobo / Falda para Ensayo de Razo - Turquesa con cinta blanca",
+        "59c902a0-0559-4ef6-b20b-7ea58c2a6215.JPG",
+        "https://drive.google.com/file/d/1uoJ4GNUm6EHv8TN587-9bVIvep2dAssO/view",
+        "59c902a0_Falda_Razo_Turquesa_cinta_blanca_PRO_v2.jpg",
+        "1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8",
+        "https://drive.google.com/file/d/1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8/view",
+        "output\\Lote_Prueba_Diario\\59c902a0_Falda_Razo_Turquesa_cinta_blanca_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto falda de raso color turquesa libertad con bobo y cinta blanca preservados fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1uoJ4GNUm6EHv8TN587-9bVIvep2dAssO\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1e2wJI3tnWOhKUTojLNgP6TpY7hiwc5t8\")"
+      ]
+    ]
+  }
+]

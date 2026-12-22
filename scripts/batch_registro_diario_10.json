@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A62:O66",
+    "data": [
+      [
+        "61",
+        "2026-11-25 16:44:07",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Tableada / Falda Profesional Tableada Shantung",
+        "1",
+        "https://drive.google.com/file/d/11Iixt-8g0lYYdFE6-gMMu3qcy3TQZqQY/view",
+        "519_Falda_Prof_Tableada_Shantung_PRO_v2.jpg",
+        "1VV3Rp_fwcx4wfFWPHZmtlV1zWctq6fhR",
+        "https://drive.google.com/file/d/1VV3Rp_fwcx4wfFWPHZmtlV1zWctq6fhR/view",
+        "output\\Lote_Prueba_Diario\\519_Falda_Prof_Tableada_Shantung_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada azul marino y falda tableada Shantung azul marino con bobo beige y plisado bicolor sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/11Iixt-8g0lYYdFE6-gMMu3qcy3TQZqQY\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1VV3Rp_fwcx4wfFWPHZmtlV1zWctq6fhR\")"
+      ],
+      [
+        "62",
+        "2026-11-25 16:44:07",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Tableada / Falda Profesional Tableada Tafeta Licrada",
+        "1",
+        "https://drive.google.com/file/d/1dsf6m5-FWDG4YOzy6UwbVTbeXDYtDxMk/view",
+        "522_Falda_Prof_Tableada_Tafeta_Licrada_PRO_v2.jpg",
+        "1bKNO_p1QdAL3da-cxCMjJNRP_zlt-5e7",
+        "https://drive.google.com/file/d/1bKNO_p1QdAL3da-cxCMjJNRP_zlt-5e7/view",
+        "output\\Lote_Prueba_Diario\\522_Falda_Prof_Tableada_Tafeta_Licrada_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto y encuadre detalle cortado intactos de falda tableada morada/uva satinada en Tafeta Licrada con alforzas, bobo recogido y doble vuelo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1dsf6m5-FWDG4YOzy6UwbVTbeXDYtDxMk\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bKNO_p1QdAL3da-cxCMjJNRP_zlt-5e7\")"
+      ],
+      [
+        "63",
+        "2026-11-25 16:44:07",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Traje Elegante con Encaje bruselas / Traje con Encaje Bruselas Manga 3/4 azul electrico con dorado",
+        "1",
+        "https://drive.google.com/file/d/1h5nS9PMp_JZS-ifp93aEfVp7VOkiWPbG/view",
+        "536_Traje_Bruselas_M34_Azul_Electrico_Dorado_PRO_v2.jpg",
+        "1J9Cq2mS5-qU-s4U2kOxMvEI-qmTswGCA",
+        "https://drive.google.com/file/d/1J9Cq2mS5-qU-s4U2kOxMvEI-qmTswGCA/view",
+        "output\\Lote_Prueba_Diario\\536_Traje_Bruselas_M34_Azul_Electrico_Dorado_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con traje azul eléctrico satinado manga 3/4, encaje Bruselas dorado en hombros y falda con plisado bicolor sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1h5nS9PMp_JZS-ifp93aEfVp7VOkiWPbG\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1J9Cq2mS5-qU-s4U2kOxMvEI-qmTswGCA\")"
+      ],
+      [
+        "64",
+        "2026-11-25 16:44:07",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Traje Elegante con Encaje bruselas / Traje con Encaje Bruselas Manga 3/4 azul marino con beach",
+        "1",
+        "https://drive.google.com/file/d/1PSE_kvXpCY7KSOOsfTed06HimY0CeuVq/view",
+        "547_Traje_Bruselas_M34_Azul_Marino_Beach_PRO_v2.jpg",
+        "1R_Dl6rJm_eawibVGMl2dyk3ZG7qzFshq",
+        "https://drive.google.com/file/d/1R_Dl6rJm_eawibVGMl2dyk3ZG7qzFshq/view",
+        "output\\Lote_Prueba_Diario\\547_Traje_Bruselas_M34_Azul_Marino_Beach_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con traje azul marino satinado manga 3/4, encaje Bruselas dorado/beige en escote, puños y falda plisada sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1PSE_kvXpCY7KSOOsfTed06HimY0CeuVq\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1R_Dl6rJm_eawibVGMl2dyk3ZG7qzFshq\")"
+      ],
+      [
+        "65",
+        "2026-11-25 16:44:07",
+        "Fotos catalogo / Para ella / Trajes completos / Traje Elegante / Traje Elegante con Encaje bruselas / Traje con Encaje Bruselas Manga 3/4 blanco",
+        "1",
+        "https://drive.google.com/file/d/1Nv8q9Z5HPeJ_1E4sjgzsuULPCSyqP-Wx/view",
+        "553_Traje_Bruselas_M34_Blanco_PRO_v2.jpg",
+        "1kl1GfKfe6n3oS9G9CL20jbfIhJZg52pL",
+        "https://drive.google.com/file/d/1kl1GfKfe6n3oS9G9CL20jbfIhJZg52pL/view",
+        "output\\Lote_Prueba_Diario\\553_Traje_Bruselas_M34_Blanco_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con traje blanco marfil satinado manga 3/4, encaje Bruselas con pedrería, alforzas y doble vuelo plisado sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1Nv8q9Z5HPeJ_1E4sjgzsuULPCSyqP-Wx\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1kl1GfKfe6n3oS9G9CL20jbfIhJZg52pL\")"
+      ]
+    ]
+  }
+]

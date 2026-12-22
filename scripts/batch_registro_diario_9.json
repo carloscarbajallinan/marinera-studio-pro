@@ -1,0 +1,93 @@
+[
+  {
+    "op": "write",
+    "range": "Registro_Imagenes_Creadas!A57:O61",
+    "data": [
+      [
+        "56",
+        "2026-11-22 20:24:03",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle en bobo de blonda",
+        "1",
+        "https://drive.google.com/file/d/1GwLqs929_bzsRO8vjUpJwdbFKeU5cFQ8/view",
+        "493_Falda_Prof_Bobo_Blonda_PRO_v2.jpg",
+        "1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR",
+        "https://drive.google.com/file/d/1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR/view",
+        "output\\Lote_Prueba_Diario\\493_Falda_Prof_Bobo_Blonda_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con vestido negro satinado, aplicaciones florales marfil, alforzas, bobo recogido y blonda negra sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1GwLqs929_bzsRO8vjUpJwdbFKeU5cFQ8\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1kekGAGPMZn9jfKGQQUgbBcQeCUsadzXR\")"
+      ],
+      [
+        "57",
+        "2026-11-22 20:24:03",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle en bobo de transparencia en 3D",
+        "1",
+        "https://drive.google.com/file/d/182f7dLi45eF9zLXBVVMj4t1mJq84ph2R/view",
+        "495_Falda_Prof_Bobo_Transparencia_3D_PRO_v2.jpg",
+        "1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s",
+        "https://drive.google.com/file/d/1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s/view",
+        "output\\Lote_Prueba_Diario\\495_Falda_Prof_Bobo_Transparencia_3D_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto y encuadre detalle intactos de falda marfil con flores 3D, encaje floral translúcido y vuelos plisados con base de madera sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/182f7dLi45eF9zLXBVVMj4t1mJq84ph2R\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1zDarodF44j1O1CZgxFvKPxC7vKFmiV7s\")"
+      ],
+      [
+        "58",
+        "2026-11-22 20:24:03",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle en bobo recogido",
+        "1",
+        "https://drive.google.com/file/d/1v91Epe23Wu34jJSFKwzPTrAM5uFpXloF/view",
+        "498_Falda_Prof_Bobo_Recogido_PRO_v2.jpg",
+        "1bNZMip9bD5G3vtNhhS47c04twf7oEqVs",
+        "https://drive.google.com/file/d/1bNZMip9bD5G3vtNhhS47c04twf7oEqVs/view",
+        "output\\Lote_Prueba_Diario\\498_Falda_Prof_Bobo_Recogido_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca de broderie y falda turquesa satinada con alforzas y bobo recogido sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1v91Epe23Wu34jJSFKwzPTrAM5uFpXloF\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1bNZMip9bD5G3vtNhhS47c04twf7oEqVs\")"
+      ],
+      [
+        "59",
+        "2026-11-22 20:24:03",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional con Detalles / Falda Profesional con Detalle Superior Trenzado",
+        "1",
+        "https://drive.google.com/file/d/180gX04PtvX3IHurv2YuO6G0PYYpX564N/view",
+        "504_Falda_Prof_Superior_Trenzado_PRO_v2.jpg",
+        "1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs",
+        "https://drive.google.com/file/d/1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs/view",
+        "output\\Lote_Prueba_Diario\\504_Falda_Prof_Superior_Trenzado_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto y encuadre detalle intactos de falda púrpura satinada plisada con detalle superior trenzado fucsia sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/180gX04PtvX3IHurv2YuO6G0PYYpX564N\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1jqm_rHxKUfcA_QPzf0b_ILt93HyfV7hs\")"
+      ],
+      [
+        "60",
+        "2026-11-22 20:24:03",
+        "Fotos catalogo / Para ella / Falda / Falda Profesional / Falda Profesional Tableada / Falda Profesional Tableada Piel de angel",
+        "1",
+        "https://drive.google.com/file/d/1hZnQ2JwRzLXMHQfsy_XpewoPayXNJ_mW/view",
+        "513_Falda_Prof_Tableada_Piel_Angel_PRO_v2.jpg",
+        "1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T",
+        "https://drive.google.com/file/d/1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T/view",
+        "output\\Lote_Prueba_Diario\\513_Falda_Prof_Tableada_Piel_Angel_PRO_v2.jpg",
+        "Antigravity Image Generator (Prompt Oficial #E5E1DE)",
+        "E-Commerce 4K",
+        "APROBADO_CATALOGO",
+        "Sujeto intacto maniquí con blusa blanca bordada corazón verde/celeste, faja rayada y falda tableada Piel de Ángel marfil sobre fondo #E5E1DE",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1hZnQ2JwRzLXMHQfsy_XpewoPayXNJ_mW\")",
+        "=IMAGE(\"https://lh3.googleusercontent.com/d/1TJ6fVRzTfE2gYe6_qn_p3njfC5ikW63T\")"
+      ]
+    ]
+  }
+]
